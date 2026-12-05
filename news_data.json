@@ -1,16 +1,336 @@
 {
-  "last_updated": "2026-12-04T22:20:50.940760+00:00",
+  "last_updated": "2026-12-05T04:05:45.934210+00:00",
   "total": 40,
   "articles": [
     {
+      "title": "Fed rate hike seen next week, with two on tap in 2027",
+      "description": "US employers faced an unexpected job loss of 6,000 in November, affecting the labor market's stability and expectations. The Federal Reserve remains committed to raising interest rates despite the recent job market decline, which raises concerns. Economists had anticipated a job gain, highlighting t",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/fed-rate-hike-seen-next-week-with-two-on-tap-in-2027/articleshow/136470286.cms",
+      "image": "https://img.etimg.com/photo/msid-136470286,imgsize-176920.cms",
+      "source": "Economic Times",
+      "published_at": "2026-12-05T03:54:16+00:00",
+      "category": "India",
+      "simple_explanation": "US employers faced an unexpected job loss of 6,000 in November, affecting the labor market's stability and expectations. The Federal Reserve remains committed to raising interest rates despite the rec"
+    },
+    {
+      "title": "5 world market themes for the week ahead",
+      "description": "Central banks worldwide, including the US Federal Reserve, are preparing for key interest rate decisions. Investors are concerned about recent warnings regarding AI risks impacting various industries, including cryptocurrencies and banking. Economic data from China, including trade and price figures",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/5-world-market-themes-for-the-week-ahead/articleshow/136470268.cms",
+      "image": "https://img.etimg.com/photo/msid-136470268,imgsize-256762.cms",
+      "source": "Economic Times",
+      "published_at": "2026-12-05T03:53:00+00:00",
+      "category": "India",
+      "simple_explanation": "Central banks worldwide, including the US Federal Reserve, are preparing for key interest rate decisions. Investors are concerned about recent warnings regarding AI risks impacting various industries,"
+    },
+    {
+      "title": "Indian equities may rebound in 2027, Nifty 50 seen at 28,500 as earnings growth accelerates: Goldman Sachs",
+      "description": "Goldman Sachs Research envisions a robust rebound for Indian equities, projecting a NIFTY 50 index benchmark of 28,500 by 2027. Anticipated growth in corporate earnings is set to hit 15 percent in the years 2027 and 2028. Despite challenges such as US tariffs and global tensions, India's economic st",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/indian-equities-may-rebound-in-2027-nifty-50-seen-at-28500-as-earnings-growth-accelerates-goldman-sachs/articleshow/136470176.cms",
+      "image": "https://img.etimg.com/photo/msid-136470176,imgsize-222774.cms",
+      "source": "Economic Times",
+      "published_at": "2026-12-05T03:47:38+00:00",
+      "category": "India",
+      "simple_explanation": "Goldman Sachs Research envisions a robust rebound for Indian equities, projecting a NIFTY 50 index benchmark of 28,500 by 2027. Anticipated growth in corporate earnings is set to hit 15 percent in the"
+    },
+    {
+      "title": "Wall St Week Ahead: Fed interest rate outlook set to test US stocks' fragile rebound",
+      "description": "Next week, the Federal Reserve is expected to raise interest rates to combat high inflation pressures. The stock market has faced volatility, especially in AI-related shares, which have started to raise doubts. Recent economic indicators suggest a cautious approach by investors as they await further",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-st-week-ahead-fed-interest-rate-outlook-set-to-test-us-stocks-fragile-rebound/articleshow/136470089.cms",
+      "image": "https://img.etimg.com/photo/msid-136470089,imgsize-71670.cms",
+      "source": "Economic Times",
+      "published_at": "2026-12-05T03:43:11+00:00",
+      "category": "India",
+      "simple_explanation": "Next week, the Federal Reserve is expected to raise interest rates to combat high inflation pressures. The stock market has faced volatility, especially in AI-related shares, which have started to rai"
+    },
+    {
+      "title": "How Investors May Respond To Snowline Gold (TSX:SGD) Yukon Land Expansion",
+      "description": "Snowline Gold acquired two Yukon mineral claim portfolios near its Rogue Project from Trailbreaker Resources and Trifecta Gold, lifting its 100%-owned land position by 42% to more than 500,000 ha with additional ground that hosts historical high grade gold intercepts and multi media geochemical anom",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/investors-may-respond-snowline-gold-031924476.html?.tsrc=rss",
+      "image": "",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-05T03:19:24+00:00",
+      "category": "Commodities",
+      "simple_explanation": "Snowline Gold acquired two Yukon mineral claim portfolios near its Rogue Project from Trailbreaker Resources and Trifecta Gold, lifting its 100%-owned land position by 42% to more than 500,000 ha with"
+    },
+    {
+      "title": "MARA Holdings (MARA) Stock Could Be Above Fair Value Despite Quantum Security Fears",
+      "description": "MARA Holdings has gone through a steep reset in recent years, and with the stock now tied closely to cryptocurrency sentiment, the real question for you is whether today’s market value is still in line with the sales it produces. With such a volatile backdrop around Bitcoin and quantum security head",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/mara-holdings-mara-stock-could-031632835.html?.tsrc=rss",
+      "image": "",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-05T03:16:32+00:00",
+      "category": "Crypto",
+      "simple_explanation": "MARA Holdings has gone through a steep reset in recent years, and with the stock now tied closely to cryptocurrency sentiment, the real question for you is whether today’s market value is still in lin"
+    },
+    {
+      "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas",
+      "description": "The major indexes essentially erased weekly stock market gains as Nvidia and OpenAI slammed AI stocks on Friday.",
+      "url": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures%3A-s%26p-500.html?.tsrc=rss",
+      "image": "",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-05T02:58:01+00:00",
+      "category": "USA",
+      "simple_explanation": "The major indexes essentially erased weekly stock market gains as Nvidia and OpenAI slammed AI stocks on Friday."
+    },
+    {
+      "title": "Warren Buffett Said ‘I Was Wrong’ About IBM and Sold Every Share. A 72-Year-Old Who Kept Her 1,000 Shares Just Watched Them Jump 9% in a Day, and She Has Collected $85,000 in Dividends",
+      "description": "Warren Buffett said “I was wrong” about IBM and sold every share by 2018. A holder who kept 1,000 shares has collected more than $85,000 in dividends, and the stock just jumped 9% in a day.",
+      "url": "https://247wallst.com/investing/2026/12/04/warren-buffett-said-i-was-wrong-about-ibm-and-sold-every-share-a-72-year-old-who-kept-her-1000-shares-just-watched-them-jump-9-in-a-day-and-she-has-collected-85000-in-dividends/?.tsrc=rss",
+      "image": "",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-05T02:47:00+00:00",
+      "category": "USA",
+      "simple_explanation": "Warren Buffett said “I was wrong” about IBM and sold every share by 2018. A holder who kept 1,000 shares has collected more than $85,000 in dividends, and the stock just jumped 9% in a day."
+    },
+    {
+      "title": "Is Guardant Health Stock Paying You Enough For The Swings?",
+      "description": "For questions about this article or underlying research, email help@trefis.com.",
+      "url": "https://www.trefis.com/stock/gh/articles/631297/is-guardant-health-stock-paying-you-enough-for-the-swings/2026-12-04?.tsrc=rss",
+      "image": "",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-05T02:20:41+00:00",
+      "category": "USA",
+      "simple_explanation": "For questions about this article or underlying research, email help@trefis.com."
+    },
+    {
+      "title": "Cheniere Energy (LNG) Joins The S&P 500 Index",
+      "description": "Cheniere Energy (NYSE:LNG) is set to join the S&P 500 index, triggering benchmark rebalancing by large index-tracking funds. The index change is expected to prompt billions of US dollars in passive flows as funds align holdings with the new S&P 500 composition. Inclusion in the S&P 500 typically inc",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/cheniere-energy-lng-joins-p-021713229.html?.tsrc=rss",
+      "image": "",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-05T02:17:13+00:00",
+      "category": "USA",
+      "simple_explanation": "Cheniere Energy (NYSE:LNG) is set to join the S&P 500 index, triggering benchmark rebalancing by large index-tracking funds. The index change is expected to prompt billions of US dollars in passive fl"
+    },
+    {
+      "title": "TeraWulf (WULF) Investors Are Losing Appetite Over This Multi-Billion-Dollar Plan",
+      "description": "TeraWulf Inc. (NASDAQ:WULF) is one of the 10 Stocks Investors Are Fleeing. TeraWulf fell by 14.5 percent on Friday to finish at $11.03 apiece, as investor sentiment was dampened by plans to raise another $5 billion in fresh funds by tapping the debt market, particularly as borrowing costs could rise",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/terawulf-wulf-investors-losing-appetite-015838396.html?.tsrc=rss",
+      "image": "",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-05T01:58:38+00:00",
+      "category": "Crypto",
+      "simple_explanation": "TeraWulf Inc. (NASDAQ:WULF) is one of the 10 Stocks Investors Are Fleeing. TeraWulf fell by 14.5 percent on Friday to finish at $11.03 apiece, as investor sentiment was dampened by plans to raise anot"
+    },
+    {
+      "title": "Here is Why Honeywell International (HON) Has Been Subject to Short Sellers’ Interest",
+      "description": "We just published the list of the 10 Worst Dow Jones Stocks to Buy Right Now and Honeywell International Inc. (NASDAQ:HON) ranked 6th on this list. During the first quarter of 2026, the Dow Jones Industrial Average index crossed 50,000 for the first time and has repeatedly broken its record highs th",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/why-honeywell-international-hon-subject-015034257.html?.tsrc=rss",
+      "image": "",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-05T01:50:34+00:00",
+      "category": "USA",
+      "simple_explanation": "We just published the list of the 10 Worst Dow Jones Stocks to Buy Right Now and Honeywell International Inc. (NASDAQ:HON) ranked 6th on this list. During the first quarter of 2026, the Dow Jones Indu"
+    },
+    {
+      "title": "MARA Holdings (MARA) is Losing Its Grip on Investor Confidence",
+      "description": "MARA Holdings Inc. (NASDAQ:MARA) is one of the 10 Stocks Investors Are Fleeing. MARA Holdings dropped its share price by 12.80 percent on Friday to finish at $5.08—just 16 cents shy of its 52-week low—as investors disposed of positions following the sharp decline in Bitcoin prices during the session",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/mara-holdings-mara-losing-grip-014932018.html?.tsrc=rss",
+      "image": "",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-05T01:49:32+00:00",
+      "category": "Crypto",
+      "simple_explanation": "MARA Holdings Inc. (NASDAQ:MARA) is one of the 10 Stocks Investors Are Fleeing. MARA Holdings dropped its share price by 12.80 percent on Friday to finish at $5.08—just 16 cents shy of its 52-week low"
+    },
+    {
+      "title": "Caterpillar (CAT) Ranked Amongst the Worst Picks Within Dow Jones Index",
+      "description": "We just published the list of the 10 Worst Dow Jones Stocks to Buy Right Now, and Caterpillar Inc. (NYSE:CAT) ranked 7th on this list. During the first quarter of 2026, the Dow Jones Industrial Average index crossed 50,000 for the first time and has repeatedly broken its record highs this year. This",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-cat-ranked-amongst-worst-014915212.html?.tsrc=rss",
+      "image": "",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-05T01:49:15+00:00",
+      "category": "USA",
+      "simple_explanation": "We just published the list of the 10 Worst Dow Jones Stocks to Buy Right Now, and Caterpillar Inc. (NYSE:CAT) ranked 7th on this list. During the first quarter of 2026, the Dow Jones Industrial Averag"
+    },
+    {
+      "title": "Short Sellers Have Been Eyeing Goldman Sachs (GS): Here is Why",
+      "description": "We just published the list of the 10 Worst Dow Jones Stocks to Buy Right Now and The Goldman Sachs Group Inc. (NYSE:GS) ranked 8th on this list. During the first quarter of 2026, the Dow Jones Industrial Average index crossed 50,000 for the first time and has repeatedly broken its record highs this ",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/short-sellers-eyeing-goldman-sachs-014722604.html?.tsrc=rss",
+      "image": "",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-05T01:47:22+00:00",
+      "category": "USA",
+      "simple_explanation": "We just published the list of the 10 Worst Dow Jones Stocks to Buy Right Now and The Goldman Sachs Group Inc. (NYSE:GS) ranked 8th on this list. During the first quarter of 2026, the Dow Jones Industr"
+    },
+    {
+      "title": "International Business Machines (IBM) is Amongst the Worst Names Within DJIA Index",
+      "description": "We just published the list of the 10 Worst Dow Jones Stocks to Buy Right Now and International Business Machines Corp (NYSE:IBM) ranked 10th on this list. During the first quarter of 2026, the Dow Jones Industrial Average index crossed 50,000 for the first time and has repeatedly broken its record h",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/international-business-machines-ibm-amongst-014503506.html?.tsrc=rss",
+      "image": "",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-05T01:45:03+00:00",
+      "category": "USA",
+      "simple_explanation": "We just published the list of the 10 Worst Dow Jones Stocks to Buy Right Now and International Business Machines Corp (NYSE:IBM) ranked 10th on this list. During the first quarter of 2026, the Dow Jon"
+    },
+    {
+      "title": "5 Worst Dow Jones Stocks to Buy Right Now",
+      "description": "During the first quarter of 2026, the Dow Jones Industrial Average index crossed 50,000 for the first time and has repeatedly broken its record highs this year. This shows how the rally continued throughout 2026. However, it is possible for investors to get carried away as any record-setting index c",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/5-worst-dow-jones-stocks-014447727.html?.tsrc=rss",
+      "image": "",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-05T01:44:47+00:00",
+      "category": "USA",
+      "simple_explanation": "During the first quarter of 2026, the Dow Jones Industrial Average index crossed 50,000 for the first time and has repeatedly broken its record highs this year. This shows how the rally continued thro"
+    },
+    {
+      "title": "Investors Just Can’t Stop Dumping Strive Inc. (ASST)",
+      "description": "Strive Inc. (NASDAQ:ASST) is one of the 10 Stocks Investors Are Fleeing. Strive extended its losing streak to a third straight session on Friday, losing 11.81 percent to close at $10.35 apiece, as investors disposed of shares in line with Bitcoin’s decline. Investor pessimism remained dampened by ca",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/investors-just-t-stop-dumping-013458990.html?.tsrc=rss",
+      "image": "",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-05T01:34:58+00:00",
+      "category": "Crypto",
+      "simple_explanation": "Strive Inc. (NASDAQ:ASST) is one of the 10 Stocks Investors Are Fleeing. Strive extended its losing streak to a third straight session on Friday, losing 11.81 percent to close at $10.35 apiece, as inv"
+    },
+    {
+      "title": "Four large-cap stocks with strong revenue growth in Q2FY27",
+      "description": "Looking for largecap stocks to watch? These four companies from the BSE LargeCap index reported strong revenue growth in the September 2026 quarter.",
+      "url": "https://www.livemint.com/market/stock-market-news/largecap-stocks-large-cap-stocks-in-india-large-cap-stocks-to-watch-11796373300721.html",
+      "image": "https://www.livemint.com/lm-img/img/2026/12/04/1600x900/logo/market_1733939870783_1796379262374_XUhM_08194196-e099-4116-a4f7-a16e71404e27_c3tU.jpg",
+      "source": "LiveMint",
+      "published_at": "2026-12-05T01:30:22+00:00",
+      "category": "India",
+      "simple_explanation": "Looking for largecap stocks to watch? These four companies from the BSE LargeCap index reported strong revenue growth in the September 2026 quarter."
+    },
+    {
+      "title": "Triple Flag Precious Metals (TSX:TFPM) Stock May Be 34% Undervalued On Cash Flow Momentum",
+      "description": "Triple Flag Precious Metals has turned a lot of early believers into long term winners, and the latest focus on its operating cash flows puts the current share price under a brighter light. With the stock now trading around $44.89, the key issue is how well that tag lines up with the cash the busine",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/triple-flag-precious-metals-tsx-011024497.html?.tsrc=rss",
+      "image": "",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-05T01:10:24+00:00",
+      "category": "Commodities",
+      "simple_explanation": "Triple Flag Precious Metals has turned a lot of early believers into long term winners, and the latest focus on its operating cash flows puts the current share price under a brighter light. With the s"
+    },
+    {
+      "title": "Google reveals major deadline amid quantum risks",
+      "description": "Websites have until March 15, 2027, to replace certificates that rely on the affected keys or face warnings in Chrome.",
+      "url": "https://www.thestreet.com/crypto/policy/google-reveals-major-deadline-amid-quantum-risks?.tsrc=rss",
+      "image": "",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-05T01:00:00+00:00",
+      "category": "Crypto",
+      "simple_explanation": "Websites have until March 15, 2027, to replace certificates that rely on the affected keys or face warnings in Chrome."
+    },
+    {
+      "title": "Razorpay heads to IPO with a profitable core and costly new bets to fund",
+      "description": "Razorpay plans to use 63% of its  ₹2,700 crore IPO proceeds on technology and operating expenses, even as its profitable core business funds loss-making growth bets.",
+      "url": "https://www.livemint.com/market/ipo/razorpay-heads-to-ipo-with-a-profitable-core-and-costly-new-bets-to-fund-11796378553896.html",
+      "image": "https://www.livemint.com/lm-img/img/2026/12/04/1600x900/logo/2-0-1261649977-Harshil-Mathur-0_1679606357944_1796403900667_3m1s_e47d9b96-d1d7-47b1-a830-75fd7343ff85_fogA.jpg",
+      "source": "LiveMint",
+      "published_at": "2026-12-05T00:30:38+00:00",
+      "category": "India",
+      "simple_explanation": "Razorpay plans to use 63% of its  ₹2,700 crore IPO proceeds on technology and operating expenses, even as its profitable core business funds loss-making growth bets."
+    },
+    {
+      "title": "Buying SPY At Once Won 38 Of 47 Dips",
+      "description": "If you're holding $1 million in cash, you're probably asking whether to buy stocks now or wait. SPY, a fund that tracks the S&P 500, sits about 5% under the record it set in early October, so prices are lower than they were but nobody knows whether the dip is over. History does show how best to put ",
+      "url": "https://www.trefis.com/stock/spy/articles/631316/buying-spy-at-once-won-38-of-47-dips/2026-12-04?.tsrc=rss",
+      "image": "",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-04T23:36:11+00:00",
+      "category": "USA",
+      "simple_explanation": "If you're holding $1 million in cash, you're probably asking whether to buy stocks now or wait. SPY, a fund that tracks the S&P 500, sits about 5% under the record it set in early October, so prices a"
+    },
+    {
+      "title": "Did Record Quarterly Results Just Shift Equinox Gold's (TSX:EQX) Investment Narrative?",
+      "description": "Equinox Gold reported record Q3 2026 revenue and adjusted EBITDA after combining with Orla Mining, supported by production of more than 237,000 ounces of gold and sales of about 248,000 ounces. The CEO described these quarterly numbers as early evidence of Equinox Gold’s shift toward an emerging sen",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/did-record-quarterly-results-just-231601318.html?.tsrc=rss",
+      "image": "",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-04T23:16:01+00:00",
+      "category": "Commodities",
+      "simple_explanation": "Equinox Gold reported record Q3 2026 revenue and adjusted EBITDA after combining with Orla Mining, supported by production of more than 237,000 ounces of gold and sales of about 248,000 ounces. The CE"
+    },
+    {
+      "title": "Fitch affirms Cote d’Ivoire at ’BB’ with stable outlook on strong growth",
+      "description": "Investing.com -- Fitch Ratings affirmed Côte d'Ivoire’s Long-Term Issuer Default Ratings at 'BB' with a Stable Outlook on Friday, balancing robust macroeconomic momentum and improving regional reserves against elevated debt-servicing costs and near-term fiscal slippage. The decision underscores the ",
+      "url": "https://finance.yahoo.com/economy/articles/fitch-affirms-cote-d-ivoire-230854084.html?.tsrc=rss",
+      "image": "",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-04T23:08:54+00:00",
+      "category": "Commodities",
+      "simple_explanation": "Investing.com -- Fitch Ratings affirmed Côte d'Ivoire’s Long-Term Issuer Default Ratings at 'BB' with a Stable Outlook on Friday, balancing robust macroeconomic momentum and improving regional reserve"
+    },
+    {
+      "title": "Fitch affirms Azerbaijan at ’BBB-’ with stable outlook on strong external buffers",
+      "description": "Investing.com -- Fitch Ratings affirmed Azerbaijan’s Long-Term Issuer Default Rating at ‘BBB-’ with a Stable Outlook on Friday, underscoring the nation’s formidable external balance sheet and peer-leading low public debt against persistent structural constraints. The decision balances substantial so",
+      "url": "https://finance.yahoo.com/economy/policy/articles/fitch-affirms-azerbaijan-bbb-stable-230624448.html?.tsrc=rss",
+      "image": "",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-04T23:06:24+00:00",
+      "category": "Commodities",
+      "simple_explanation": "Investing.com -- Fitch Ratings affirmed Azerbaijan’s Long-Term Issuer Default Rating at ‘BBB-’ with a Stable Outlook on Friday, underscoring the nation’s formidable external balance sheet and peer-lea"
+    },
+    {
+      "title": "Cheniere Energy and Roivant Sciences to Join the S&P 500. These Stocks Are Leaving.",
+      "description": "Cheniere Energy and Roivant Sciences are set to join the S&P 500 as part of the benchmark stock index’s final quarterly rebalancing of the year.",
+      "url": "https://finance.yahoo.com/m/16379c55-d02a-3fb9-9295-add8a5e9be6b/cheniere-energy-and-roivant.html?.tsrc=rss",
+      "image": "",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-04T23:04:00+00:00",
+      "category": "USA",
+      "simple_explanation": "Cheniere Energy and Roivant Sciences are set to join the S&P 500 as part of the benchmark stock index’s final quarterly rebalancing of the year."
+    },
+    {
+      "title": "S&P 500, Nasdaq End Lower Amid Nvidia Weakness, While Quantum Security Risks Weigh On Bitcoin —  NVDA, TSLA, IBM, ANT In Focus",
+      "description": "Bitcoin prices hit a two-year low as an appeal from U.S. officials and tech firms to upgrade cyber defenses rattled the sector.",
+      "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-lower-amid-nvidia-weakness-while-quantum-security-risks-weigh-on-bitcoin-nvda-tsla-ibm-ant-in-focus/cN5IOXGR9sN?.tsrc=rss",
+      "image": "",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-04T22:58:08+00:00",
+      "category": "USA",
+      "simple_explanation": "Bitcoin prices hit a two-year low as an appeal from U.S. officials and tech firms to upgrade cyber defenses rattled the sector."
+    },
+    {
       "title": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
-      "description": "",
+      "description": "Nvidia CEO Jensen Huang is embroiled in a scandal over an affair with a suspected Chinese spy who was an executive at Megaspeed, a Nvidia customer.",
       "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
       "image": "",
       "source": "CNBC",
-      "published_at": "2026-12-04T22:20:22+00:00",
+      "published_at": "2026-12-04T22:49:55+00:00",
       "category": "USA",
-      "simple_explanation": ""
+      "simple_explanation": "Nvidia CEO Jensen Huang is embroiled in a scandal over an affair with a suspected Chinese spy who was an executive at Megaspeed, a Nvidia customer."
+    },
+    {
+      "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
+      "description": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang.",
+      "url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
+      "image": "",
+      "source": "CNBC World",
+      "published_at": "2026-12-04T22:49:18+00:00",
+      "category": "Global",
+      "simple_explanation": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang."
+    },
+    {
+      "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
+      "description": "Buying back discounted shares could leave Metaplanet with fewer coins in its treasury but more Bitcoin behind each remaining share.",
+      "url": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2X3YT6NGAV29VGER3AJRNFW/hi-metaplanet-seeks-bitcoin-1.jpg",
+      "source": "CoinTelegraph",
+      "published_at": "2026-12-04T22:46:06+00:00",
+      "category": "Crypto",
+      "simple_explanation": "Buying back discounted shares could leave Metaplanet with fewer coins in its treasury but more Bitcoin behind each remaining share."
+    },
+    {
+      "title": "Bitcoin crashes below $42,000 as quantum stocks' big week runs into an OpenAI rumor",
+      "description": "Bitcoin's slide deepened Friday night as an unconfirmed OpenAI report reversed the week's quantum stock rally.",
+      "url": "https://finance.yahoo.com/technology/article/bitcoin-crashes-below-42000-as-quantum-stocks-big-week-runs-into-an-openai-rumor-014623435.html?.tsrc=rss",
+      "image": "",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-04T22:42:06+00:00",
+      "category": "Crypto",
+      "simple_explanation": "Bitcoin's slide deepened Friday night as an unconfirmed OpenAI report reversed the week's quantum stock rally."
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "description": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
+      "source": "CoinTelegraph",
+      "published_at": "2026-12-04T22:28:34+00:00",
+      "category": "Crypto",
+      "simple_explanation": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
     },
     {
       "title": "Hedge funds boost bullish Brent oil bets at fastest pace since August",
@@ -23,54 +343,14 @@
       "simple_explanation": "Investing.com -- Hedge funds increased their bullish bets on Brent crude oil at the fastest pace since August, as renewed violence in the Middle East shifted attention away from concerns about an over"
     },
     {
-      "title": "Nvidia says quarterly earnings filing will be delayed",
-      "description": "Nvidia said in a filing that it won’t be able to submit its quarterly earnings statement on time with the SEC.",
-      "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
-      "image": "",
-      "source": "CNBC",
-      "published_at": "2026-12-04T22:14:05+00:00",
-      "category": "USA",
-      "simple_explanation": "Nvidia said in a filing that it won’t be able to submit its quarterly earnings statement on time with the SEC."
-    },
-    {
-      "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q Filing; Fed Rate Hike, 23-Hour Trading Ahead",
-      "description": "The major indexes essentially erased weekly stock market gains as Nvidia and OpenAI slammed AI stocks on Friday.",
-      "url": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures%3A-s%26p-500.html?.tsrc=rss",
+      "title": "Gold Rebounds as Weak Jobs Report Complicates Fed Outlook",
+      "description": "Happy Friday, traders. Welcome to our weekly market wrap, where we look back at the last five trading days and the economic data, market news, and headlines that have shaped gold prices and other key correlated assets.",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/gold-rebounds-weak-jobs-report-221318132.html?.tsrc=rss",
       "image": "",
       "source": "Yahoo Finance",
-      "published_at": "2026-12-04T22:12:05+00:00",
-      "category": "USA",
-      "simple_explanation": "The major indexes essentially erased weekly stock market gains as Nvidia and OpenAI slammed AI stocks on Friday."
-    },
-    {
-      "title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
-      "description": "The Bitcoin index specified in Trump Media’s loan agreement fell below an independently estimated liquidation range.",
-      "url": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation?.tsrc=rss",
-      "image": "",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-04T22:06:02+00:00",
-      "category": "Crypto",
-      "simple_explanation": "The Bitcoin index specified in Trump Media’s loan agreement fell below an independently estimated liquidation range."
-    },
-    {
-      "title": "Charles Hoskinson says Satoshi's Bitcoin will be stolen",
-      "description": "Cardano founder says Bitcoin has no defence for its creator’s dormant coins unless Satoshi moves them himself.",
-      "url": "https://www.thestreet.com/crypto/markets/charles-hoskinson-says-satoshis-bitcoin-will-be-stolen?.tsrc=rss",
-      "image": "",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-04T22:00:00+00:00",
-      "category": "Crypto",
-      "simple_explanation": "Cardano founder says Bitcoin has no defence for its creator’s dormant coins unless Satoshi moves them himself."
-    },
-    {
-      "title": "S&P 500 Is Little Changed This Week; Technology Shares Drop",
-      "description": "The S&P 500 was little changed this week as technology stocks dropped and industrials gained. The",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-little-changed-week-215846184.html?.tsrc=rss",
-      "image": "",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-04T21:58:46+00:00",
-      "category": "USA",
-      "simple_explanation": "The S&P 500 was little changed this week as technology stocks dropped and industrials gained. The"
+      "published_at": "2026-12-04T22:13:18+00:00",
+      "category": "Commodities",
+      "simple_explanation": "Happy Friday, traders. Welcome to our weekly market wrap, where we look back at the last five trading days and the economic data, market news, and headlines that have shaped gold prices and other key "
     },
     {
       "title": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
@@ -83,46 +363,6 @@
       "simple_explanation": "The US Treasury’s order restricting transfers involving MEXC will now take effect on Jan. 9, 2027, with all other provisions remaining unchanged."
     },
     {
-      "title": "Update: AI Stock Sell-Off Drives Worst Nasdaq Composite Day in 2 Weeks",
-      "description": "(Updates with market moves at the end of the day, and other changes, if any.) The Nasdaq Composit",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/ai-stock-sell-off-drives-214024795.html?.tsrc=rss",
-      "image": "",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-04T21:40:24+00:00",
-      "category": "USA",
-      "simple_explanation": "(Updates with market moves at the end of the day, and other changes, if any.) The Nasdaq Composit"
-    },
-    {
-      "title": "Bitcoin slumps 10% to fall below $50,000 as tech doubts deepen",
-      "description": "Bitcoin dived a further 10 percent Friday on fears that AI threatens the encryption underpinning cryptocurrencies, adding to growing uncertainty about technology stocks after weeks of volatile trading. \"It has been a week in which digital asset prices slumped on concerns surrounding the dangers of q",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/most-asian-stocks-build-gains-024809051.html?.tsrc=rss",
-      "image": "",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-04T21:37:00+00:00",
-      "category": "Crypto",
-      "simple_explanation": "Bitcoin dived a further 10 percent Friday on fears that AI threatens the encryption underpinning cryptocurrencies, adding to growing uncertainty about technology stocks after weeks of volatile trading"
-    },
-    {
-      "title": "Bitcoin crashes below $50K for first time in 34 months",
-      "description": "The world’s largest cryptocurrency, Bitcoin, continues to crash lower.",
-      "url": "https://www.thestreet.com/crypto/markets/bitcoin-crashes-below-50k-for-first-time-in-34-months?.tsrc=rss",
-      "image": "",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-04T21:32:05+00:00",
-      "category": "Crypto",
-      "simple_explanation": "The world’s largest cryptocurrency, Bitcoin, continues to crash lower."
-    },
-    {
-      "title": "Stock Market Today: Nasdaq Sinks As S&P 500 Breaks A Key Level; Nvidia, Taiwan Semi Tumble (Live Coverage)",
-      "description": "The Dow slipped and the Nasdaq dived as AI stocks sold off on OpenAI and Nvidia reports. Jobs unexpectedly fell in November.",
-      "url": "https://finance.yahoo.com/m/91f40ef0-23cf-382c-9745-f3879df453dd/stock-market-today%3A-nasdaq.html?.tsrc=rss",
-      "image": "",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-04T21:28:19+00:00",
-      "category": "USA",
-      "simple_explanation": "The Dow slipped and the Nasdaq dived as AI stocks sold off on OpenAI and Nvidia reports. Jobs unexpectedly fell in November."
-    },
-    {
       "title": "Bitcoin faces a race against time to prepare for quantum threat",
       "description": "The challenge for Bitcoin is not just cracking the quantum problem, but getting its decentralized community to agree on a solution and put it into action.",
       "url": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
@@ -131,26 +371,6 @@
       "published_at": "2026-12-04T21:28:07+00:00",
       "category": "USA",
       "simple_explanation": "The challenge for Bitcoin is not just cracking the quantum problem, but getting its decentralized community to agree on a solution and put it into action."
-    },
-    {
-      "title": "US Equity Indexes Edge Up Following Huang's Testimony, Mixed Macroeconomic Data This Week",
-      "description": "US equity indexes eked out a gain after Jensen Huang, Nvidia's (NVDA) chief executive officer, testi",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-edge-following-212302906.html?.tsrc=rss",
-      "image": "",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-04T21:23:02+00:00",
-      "category": "USA",
-      "simple_explanation": "US equity indexes eked out a gain after Jensen Huang, Nvidia's (NVDA) chief executive officer, testi"
-    },
-    {
-      "title": "Update: US Equity Indexes Drop as Mega-Cap Technology Slides Following OpenAI's Revenue Slowdown Speculation",
-      "description": "(Updates with index/price moves, macroeconomic data, and company/geopolitical news from the first pa",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-drop-mega-212124106.html?.tsrc=rss",
-      "image": "",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-04T21:21:24+00:00",
-      "category": "USA",
-      "simple_explanation": "(Updates with index/price moves, macroeconomic data, and company/geopolitical news from the first pa"
     },
     {
       "title": "TSX Closer: The Index Snaps a Seven-Session Rally as Technology, Base Metals and Energy Stocks Decline",
@@ -163,16 +383,6 @@
       "simple_explanation": "The S&P/TSX Composite Index edged lower on Friday, snapping a seven-session rally as losses in infor"
     },
     {
-      "title": "The Stock Market Just Did This for Only the 13th Time in 56 Years. Here's What History Says Comes Next.",
-      "description": "The S&P 500 lost 8.6% in the week that ended Nov. 20. A look at every similar week since 1970 shows why the usual rebound story is incomplete.",
-      "url": "https://www.fool.com/investing/2026/12/04/stock-market-did-this-13th-time-56-years-what-history-says-comes-next/?.tsrc=rss",
-      "image": "",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-04T21:20:05+00:00",
-      "category": "USA",
-      "simple_explanation": "The S&P 500 lost 8.6% in the week that ended Nov. 20. A look at every similar week since 1970 shows why the usual rebound story is incomplete."
-    },
-    {
       "title": "Binance warns Chrome flaw could expose Android users’ saved passwords",
       "description": "Binance urged Android users to update their software, warning that opening a malicious webpage could trigger a Chrome flaw unrelated to its systems.",
       "url": "https://cointelegraph.com/news/binance-warns-chrome-flaw-could-expose-android-users-saved-passwords?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -183,16 +393,6 @@
       "simple_explanation": "Binance urged Android users to update their software, warning that opening a malicious webpage could trigger a Chrome flaw unrelated to its systems."
     },
     {
-      "title": "AI and Quantum Are on a Collision Course. That’s Not Necessarily a Bad Thing.",
-      "description": "Anthropic’s research highlights the risks to encryption, while IBM’s research chief sees AI speeding up quantum development.",
-      "url": "https://finance.yahoo.com/m/b8830a11-2dae-3393-9fc8-073fbe70b948/ai-and-quantum-are-on-a.html?.tsrc=rss",
-      "image": "",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-04T21:12:00+00:00",
-      "category": "Crypto",
-      "simple_explanation": "Anthropic’s research highlights the risks to encryption, while IBM’s research chief sees AI speeding up quantum development."
-    },
-    {
       "title": "10-year Treasury yield slides after unexpected November decline in jobs",
       "description": "Treasury yields were lower on Friday as the economy unexpectedly lost 6,000 jobs in November.",
       "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
@@ -201,206 +401,6 @@
       "published_at": "2026-12-04T21:11:46+00:00",
       "category": "USA",
       "simple_explanation": "Treasury yields were lower on Friday as the economy unexpectedly lost 6,000 jobs in November."
-    },
-    {
-      "title": "Bitcoin Fell Below $50,000. I Still Think It Tops $100,000 by 2031",
-      "description": "The quantum scare hit a crypto market that was already weak. Record fear has rewarded patient Bitcoin holders before, and I think it will again.",
-      "url": "https://www.fool.com/investing/2026/12/04/bitcoin-fell-below-usd50-000-i-still-think-it-tops-usd100-000-by-2031/?.tsrc=rss",
-      "image": "",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-04T21:07:38+00:00",
-      "category": "Crypto",
-      "simple_explanation": "The quantum scare hit a crypto market that was already weak. Record fear has rewarded patient Bitcoin holders before, and I think it will again."
-    },
-    {
-      "title": "Sector Update: Energy Stocks Mixed Late Afternoon",
-      "description": "Energy stocks were mixed late Friday afternoon with the NYSE Energy Sector Index little changed, par",
-      "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-mixed-afternoon-205225860.html?.tsrc=rss",
-      "image": "",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-04T20:52:25+00:00",
-      "category": "Commodities",
-      "simple_explanation": "Energy stocks were mixed late Friday afternoon with the NYSE Energy Sector Index little changed, par"
-    },
-    {
-      "title": "OpenAI tells employees it must ‘lean into the pressures’ of being public company",
-      "description": "Brockman's memo comes as OpenAI is gearing up for a potentially massive IPO that is expected to take place next year.",
-      "url": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
-      "image": "",
-      "source": "CNBC",
-      "published_at": "2026-12-04T20:51:32+00:00",
-      "category": "USA",
-      "simple_explanation": "Brockman's memo comes as OpenAI is gearing up for a potentially massive IPO that is expected to take place next year."
-    },
-    {
-      "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
-      "description": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang.",
-      "url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
-      "image": "",
-      "source": "CNBC World",
-      "published_at": "2026-12-04T20:45:30+00:00",
-      "category": "Global",
-      "simple_explanation": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang."
-    },
-    {
-      "title": "Crypto rout unlikely to fuel unwind of stablecoin Treasury holdings",
-      "description": "This week saw a notable selloff in cryptocurrencies, raising alarms regarding the demand for stablecoins in Treasury bills. Analysts assert that the Treasury market is capable of absorbing a gradual withdrawal from the crypto space without major disruptions. Although the stablecoin market has expand",
-      "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/crypto-rout-unlikely-to-fuel-unwind-of-stablecoin-treasury-holdings/articleshow/136465364.cms",
-      "image": "https://img.etimg.com/photo/msid-136465364,imgsize-258966.cms",
-      "source": "Economic Times",
-      "published_at": "2026-12-04T20:45:00+00:00",
-      "category": "India",
-      "simple_explanation": "This week saw a notable selloff in cryptocurrencies, raising alarms regarding the demand for stablecoins in Treasury bills. Analysts assert that the Treasury market is capable of absorbing a gradual w"
-    },
-    {
-      "title": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
-      "description": "Prosecutors sought a prison term of five years for John Bolton, the former Trump White House advisor who once served as U.S. ambassador to the United Nations.",
-      "url": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
-      "image": "",
-      "source": "CNBC",
-      "published_at": "2026-12-04T20:44:17+00:00",
-      "category": "USA",
-      "simple_explanation": "Prosecutors sought a prison term of five years for John Bolton, the former Trump White House advisor who once served as U.S. ambassador to the United Nations."
-    },
-    {
-      "title": "Update: US Equity Indexes Retreat as OpenAI's Revenue Slowdown Rumors Sink Mega-Cap Technology",
-      "description": "(Updates with index/price moves from the first paragraph.) US equity indexes fell as reports that",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-retreat-openai-204322395.html?.tsrc=rss",
-      "image": "",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-04T20:43:22+00:00",
-      "category": "USA",
-      "simple_explanation": "(Updates with index/price moves from the first paragraph.) US equity indexes fell as reports that"
-    },
-    {
-      "title": "Carl Icahn's firm hits record low after report bondholders hire advisers amid debt selloff",
-      "description": "Icahn Enterprises is facing troubled waters as its share value plummets to a historic low. In response, bondholders are seeking legal counsel and exploring collaborative strategies to tackle the firm’s considerable debt. With $1.4 billion in bonds maturing in 2027, the company's refinancing outlook ",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/carl-icahns-firm-hits-record-low-after-report-bondholders-hire-advisers-amid-debt-selloff/articleshow/136465313.cms",
-      "image": "https://img.etimg.com/photo/msid-136465313,imgsize-83919.cms",
-      "source": "Economic Times",
-      "published_at": "2026-12-04T20:40:36+00:00",
-      "category": "India",
-      "simple_explanation": "Icahn Enterprises is facing troubled waters as its share value plummets to a historic low. In response, bondholders are seeking legal counsel and exploring collaborative strategies to tackle the firm’"
-    },
-    {
-      "title": "‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec",
-      "description": "Memecoin trading proved Solana could support institutional-scale activity, helping attract financial firms, says the Solana Foundation’s Nick Ducoff.",
-      "url": "https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8FC70J7MM9A71X9NDVGCHMF/running-token.png",
-      "source": "CoinTelegraph",
-      "published_at": "2026-12-04T20:39:45+00:00",
-      "category": "Crypto",
-      "simple_explanation": "Memecoin trading proved Solana could support institutional-scale activity, helping attract financial firms, says the Solana Foundation’s Nick Ducoff."
-    },
-    {
-      "title": "Oracle's five-year CDS widens to new peak, bond yield hits record high",
-      "description": "Oracle's credit default swap experienced a notable surge amid reports indicating OpenAI fell short of revenue targets by nearly 20 percent. This development pushed the yield on Oracle's bonds to unprecedented levels, raising alarm among investors. The company's stock took a significant hit, plummeti",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/oracles-five-year-cds-widens-to-new-peak-bond-yield-hits-record-high/articleshow/136465251.cms",
-      "image": "https://img.etimg.com/photo/msid-136465251,imgsize-1097021.cms",
-      "source": "Economic Times",
-      "published_at": "2026-12-04T20:23:42+00:00",
-      "category": "India",
-      "simple_explanation": "Oracle's credit default swap experienced a notable surge amid reports indicating OpenAI fell short of revenue targets by nearly 20 percent. This development pushed the yield on Oracle's bonds to unpre"
-    },
-    {
-      "title": "Bitcoin’s Rout Rattles Crypto’s Pioneers and Wall Street Buyers",
-      "description": "Bitcoin’s rout is leaving a mark on two very different constituencies that helped turn the cryptocurrency into a trillion-dollar asset: longtime holders who have weathered successive boom-and-bust cycles and the newer money that helped propel the entire asset class into the mainstream.",
-      "url": "https://www.livemint.com/market/bitcoins-rout-rattles-crypto-s-pioneers-and-wall-street-buyers-11796415795592.html",
-      "image": "https://www.livemint.com/lm-img/img/2024/12/06/1600x900/logo/market3_1733466045716_1733466057117.png",
-      "source": "LiveMint",
-      "published_at": "2026-12-04T20:23:15+00:00",
-      "category": "India",
-      "simple_explanation": "Bitcoin’s rout is leaving a mark on two very different constituencies that helped turn the cryptocurrency into a trillion-dollar asset: longtime holders who have weathered successive boom-and-bust cyc"
-    },
-    {
-      "title": "Bitcoin exchange inflows reach highest level since FTX collapse",
-      "description": "Bitcoin fell below $50,000 as exchange inflows surged and investors recorded $4 billion in losses amid quantum security fears.",
-      "url": "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M5YMN410HHB04XQCTHZ2P4NF/crypto-bitcoin-storage.jpg",
-      "source": "CoinTelegraph",
-      "published_at": "2026-12-04T20:15:03+00:00",
-      "category": "Crypto",
-      "simple_explanation": "Bitcoin fell below $50,000 as exchange inflows surged and investors recorded $4 billion in losses amid quantum security fears."
-    },
-    {
-      "title": "How Canada can turn its paper pipelines into the real thing",
-      "description": "David Knight Legg: Canada could help meet global energy demand in a more divided and dangerous world, but we need to act now",
-      "url": "https://financialpost.com/opinion/how-canada-can-turn-its-paper-pipelines-into-the-real-thing/?.tsrc=rss",
-      "image": "",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-04T20:13:06+00:00",
-      "category": "Commodities",
-      "simple_explanation": "David Knight Legg: Canada could help meet global energy demand in a more divided and dangerous world, but we need to act now"
-    },
-    {
-      "title": "BC-Gold-Silver",
-      "description": "NEW YORK (AP) — Futures trading on the NY Merc Friday:Open High Low Settle Chg.'s open int 344,781 up 4,113  SILVER  5,000 troy oz.",
-      "url": "https://finance.yahoo.com/markets/commodities/articles/bc-gold-silver-200014855.html?.tsrc=rss",
-      "image": "",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-04T20:00:14+00:00",
-      "category": "Commodities",
-      "simple_explanation": "NEW YORK (AP) — Futures trading on the NY Merc Friday:Open High Low Settle Chg.'s open int 344,781 up 4,113  SILVER  5,000 troy oz."
-    },
-    {
-      "title": "Token Terminal to acquire Artemis’ crypto data business",
-      "description": "Artemis will focus on AI-powered investment research across asset classes, with its crypto data customers moving to Token Terminal.",
-      "url": "https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M912QS5CQ08W85WW1PGRTWPZ/piece-unite-blockchain-cube.png",
-      "source": "CoinTelegraph",
-      "published_at": "2026-12-04T19:52:10+00:00",
-      "category": "Crypto",
-      "simple_explanation": "Artemis will focus on AI-powered investment research across asset classes, with its crypto data customers moving to Token Terminal."
-    },
-    {
-      "title": "Dollar drops after jobs report but set for weekly gain",
-      "description": "GLOBAL-FOREX/ (UPDATE 5, GRAPHICS):FOREX-Dollar drops after jobs report but set for weekly gain",
-      "url": "https://www.livemint.com/market/dollar-drops-after-jobs-report-but-set-for-weekly-gain-11796413888411.html",
-      "image": "https://www.livemint.com/lm-img/img/2024/12/06/1600x900/logo/market3_1733466045716_1733466057117.png",
-      "source": "LiveMint",
-      "published_at": "2026-12-04T19:51:27+00:00",
-      "category": "India",
-      "simple_explanation": "GLOBAL-FOREX/ (UPDATE 5, GRAPHICS):FOREX-Dollar drops after jobs report but set for weekly gain"
-    },
-    {
-      "title": "Oil falls after US employment declines, crude inventories build",
-      "description": "GLOBAL-OIL:Oil falls after US employment declines, crude inventories build",
-      "url": "https://www.livemint.com/market/oil-falls-after-us-employment-declines-crude-inventories-build-11796412789256.html",
-      "image": "https://www.livemint.com/lm-img/img/2024/12/06/1600x900/logo/market1_1733465997762_1733466008348.jpg",
-      "source": "LiveMint",
-      "published_at": "2026-12-04T19:33:08+00:00",
-      "category": "India",
-      "simple_explanation": "GLOBAL-OIL:Oil falls after US employment declines, crude inventories build"
-    },
-    {
-      "title": "Gold heads for second weekly gain as weak US jobs data eases higher-rate worries",
-      "description": "GLOBAL-PRECIOUS:Gold heads for second weekly gain as weak US jobs data eases higher-rate worries",
-      "url": "https://www.livemint.com/market/gold-heads-for-second-weekly-gain-as-weak-us-jobs-data-eases-higher-rate-worries-11796412291381.html",
-      "image": "https://www.livemint.com/lm-img/img/2024/12/06/1600x900/logo/market_4_1733466069237_1733466076549.png",
-      "source": "LiveMint",
-      "published_at": "2026-12-04T19:24:50+00:00",
-      "category": "India",
-      "simple_explanation": "GLOBAL-PRECIOUS:Gold heads for second weekly gain as weak US jobs data eases higher-rate worries"
-    },
-    {
-      "title": "Update: US Equity Indexes Drop as OpenAI Sales-Slump Speculation Hits Mega-Cap Technology",
-      "description": "(Updates with index/price moves, macroeconomic data, and company/geopolitical news from the first pa",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-drop-openai-185754144.html?.tsrc=rss",
-      "image": "",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-04T18:57:54+00:00",
-      "category": "USA",
-      "simple_explanation": "(Updates with index/price moves, macroeconomic data, and company/geopolitical news from the first pa"
-    },
-    {
-      "title": "Sector Update: Energy Stocks Edge Lower Friday Afternoon",
-      "description": "Energy stocks eased Friday afternoon with the NYSE Energy Sector Index dropping 0.1% and the State S",
-      "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-edge-lower-185248597.html?.tsrc=rss",
-      "image": "",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-04T18:52:48+00:00",
-      "category": "Commodities",
-      "simple_explanation": "Energy stocks eased Friday afternoon with the NYSE Energy Sector Index dropping 0.1% and the State S"
     }
   ]
 }
