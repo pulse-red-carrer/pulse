@@ -1,46 +1,326 @@
 {
-  "last_updated": "2026-12-24T13:22:10.199645+00:00",
+  "last_updated": "2026-12-24T19:48:01.429721+00:00",
   "total": 40,
   "articles": [
     {
-      "title": "US Equity Futures Higher Following US-China Trade Truce",
-      "description": "US equity futures edged slightly higher pre-bell Thursday after news of a six-month trade truce betw",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-higher-following-131617318.html?.tsrc=rss",
+      "title": "Wall Street higher, dollar dips as Trump to sign chip crackdown",
+      "description": "GLOBAL-MARKETS:Wall Street higher, dollar dips as Trump to sign chip crackdown",
+      "url": "https://www.livemint.com/market/wall-street-higher-dollar-dips-as-trump-to-sign-chip-crackdown-11798141290077.html",
+      "image": "https://www.livemint.com/lm-img/img/2024/12/06/1600x900/logo/market_2_1733466021722_1733466033367.jpg",
+      "source": "LiveMint",
+      "published_at": "2026-12-24T19:41:29+00:00",
+      "category": "India",
+      "simple_explanation": "GLOBAL-MARKETS:Wall Street higher, dollar dips as Trump to sign chip crackdown"
+    },
+    {
+      "title": "Arabica coffee closes down after setting eight-week high",
+      "description": "GLOBAL-SOFTS/ (UPDATE 2):SOFTS-Arabica coffee closes down after setting eight-week high",
+      "url": "https://www.livemint.com/market/arabica-coffee-closes-down-after-setting-eight-week-high-11798141226456.html",
+      "image": "https://www.livemint.com/lm-img/img/2024/12/06/1600x900/logo/market1_1733465997762_1733466008348.jpg",
+      "source": "LiveMint",
+      "published_at": "2026-12-24T19:40:25+00:00",
+      "category": "India",
+      "simple_explanation": "GLOBAL-SOFTS/ (UPDATE 2):SOFTS-Arabica coffee closes down after setting eight-week high"
+    },
+    {
+      "title": "Investors feel holiday cheer, but how long will the good times last?",
+      "description": "Stocks are gaining ground heading into 2027 after months of turbulence. Yet a range of risks could dampen investor sentiment next year, according to Wall Street analysts.",
+      "url": "https://www.cbsnews.com/news/2027-stock-market-forecast-ai-risks/?.tsrc=rss",
       "image": "",
       "source": "Yahoo Finance",
-      "published_at": "2026-12-24T13:16:17+00:00",
+      "published_at": "2026-12-24T19:20:07+00:00",
       "category": "USA",
-      "simple_explanation": "US equity futures edged slightly higher pre-bell Thursday after news of a six-month trade truce betw"
+      "simple_explanation": "Stocks are gaining ground heading into 2027 after months of turbulence. Yet a range of risks could dampen investor sentiment next year, according to Wall Street analysts."
     },
     {
-      "title": "From ‘Home Alone’ to ‘The Santa Clause,’ what Christmas movies reveal about an insurance gap",
-      "description": "Characters in popular Christmas movies endure several accidents and near misses — a seasonal reminder of the importance of disability coverage.",
-      "url": "https://www.cnbc.com/2026/12/24/christmas-movies-long-term-disability-insurance.html",
+      "title": "Bitcoin Whales Resume Buying as Price Battles for $50,000, While ETF Demand Lags",
+      "description": "Large Bitcoin (CRYPTO: $BTC) holders are accumulating again as the cryptocurrency tries to reclaim $50,000, but ins...",
+      "url": "https://www.cryptoprowl.com/releases/bitcoin-whales-resume-buying-as-price-battles-for-50000-while-etf-demand-lags-8538?.tsrc=rss",
       "image": "",
-      "source": "CNBC",
-      "published_at": "2026-12-24T13:15:01+00:00",
-      "category": "USA",
-      "simple_explanation": "Characters in popular Christmas movies endure several accidents and near misses — a seasonal reminder of the importance of disability coverage."
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-24T19:20:00+00:00",
+      "category": "Crypto",
+      "simple_explanation": "Large Bitcoin (CRYPTO: $BTC) holders are accumulating again as the cryptocurrency tries to reclaim $50,000, but ins..."
     },
     {
-      "title": "CDSL hits 20 crore demat accounts milestone; what does it mean for investors and should you buy its stock?",
-      "description": "CDSL share price target: Market experts have shares a positive outlook on CDSL stock, saying 20 crore demat accounts milestone is the reflection of its leadership. Religare Broking has recommended Buy rating on CDSL shares for a target price of  ₹1,781.",
-      "url": "https://www.livemint.com/market/stock-market-news/cdsl-hits-20-crore-demat-accounts-milestone-what-does-it-mean-for-investors-and-should-you-buy-its-stock-11798116982210.html",
-      "image": "https://www.livemint.com/lm-img/img/2026/12/24/1600x900/logo/cdsl_stock_1798117353656_gIX0_1798117360823_20dx_23597c6a-0e3f-4150-9be2-fc5c53693553_edOq.jpg",
+      "title": "Every $1,000 Bitcoin Move Now Shifts Strategy's Holdings by $855 Million",
+      "description": "Strategy gained 5.60% Thursday as bitcoin rebounded above $49,000 before the holiday.",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/every-1-000-bitcoin-move-191731522.html?.tsrc=rss",
+      "image": "",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-24T19:17:31+00:00",
+      "category": "Crypto",
+      "simple_explanation": "Strategy gained 5.60% Thursday as bitcoin rebounded above $49,000 before the holiday."
+    },
+    {
+      "title": "Coinbase Stock Climbs Past $100, but Nearly Half Its Revenue Isn't Trading",
+      "description": "The crypto exchange rose 3.02% Thursday as bitcoin's rebound lifted hopes for busier markets.",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-stock-climbs-past-100-191716458.html?.tsrc=rss",
+      "image": "",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-24T19:17:16+00:00",
+      "category": "Crypto",
+      "simple_explanation": "The crypto exchange rose 3.02% Thursday as bitcoin's rebound lifted hopes for busier markets."
+    },
+    {
+      "title": "Gold Stocks Investors Are Screening As Newmont And Barrick Track Bullion Demand",
+      "description": "Gold is back in the spotlight as governments lean on debt, central banks quietly add bullion, and big investment banks talk up multi year targets that pull attention away from high flying risk trades. Investors sense that safe havens and real assets might matter more again and few want to be late if",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/gold-stocks-investors-screening-newmont-191320039.html?.tsrc=rss",
+      "image": "",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-24T19:13:20+00:00",
+      "category": "Commodities",
+      "simple_explanation": "Gold is back in the spotlight as governments lean on debt, central banks quietly add bullion, and big investment banks talk up multi year targets that pull attention away from high flying risk trades."
+    },
+    {
+      "title": "Stocks Climb in Shortened Session as Markets Continue Year-End Rally",
+      "description": "U.S. stocks gained in a shortened Thursday session after Washington and Beijing extended their trade truce, while investors weighed elevated inflation, rate expectations and consumer risks.",
+      "url": "https://www.ibtimes.com/us-stocks-rise-china-trade-truce-extension-3811286?.tsrc=rss",
+      "image": "",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-24T19:02:12+00:00",
+      "category": "USA",
+      "simple_explanation": "U.S. stocks gained in a shortened Thursday session after Washington and Beijing extended their trade truce, while investors weighed elevated inflation, rate expectations and consumer risks."
+    },
+    {
+      "title": "Prediction: What Would Bitcoin Be Worth if It Captured 25% of Gold’s Market Value?",
+      "description": "Bitcoin has slid more than 60% from its peak, yet the digital gold pitch refuses to die. Run the numbers on a quarter of gold's market value, and the price tag on a single coin gets startling fast.",
+      "url": "https://247wallst.com/investing/cryptocurrency/2026/12/24/prediction-what-would-bitcoin-be-worth-if-it-captured-25-of-golds-market-value/?.tsrc=rss",
+      "image": "",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-24T19:01:17+00:00",
+      "category": "Crypto",
+      "simple_explanation": "Bitcoin has slid more than 60% from its peak, yet the digital gold pitch refuses to die. Run the numbers on a quarter of gold's market value, and the price tag on a single coin gets startling fast."
+    },
+    {
+      "title": "The $6 billion crypto heist heard around the world",
+      "description": "Scott Melker discusses seven of the biggest trends seen across the crypto space in 2026, including the Binance hack that saw over $6 billion in digital assets stolen. \"The Daily Wolf with Scott Melker\" airs every day at 12:00 p.m. Tune in for your daily dose of all things crypto.",
+      "url": "https://finance.yahoo.com/video/6-billion-crypto-heist-heard-190000770.html?.tsrc=rss",
+      "image": "",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-24T19:00:00+00:00",
+      "category": "Crypto",
+      "simple_explanation": "Scott Melker discusses seven of the biggest trends seen across the crypto space in 2026, including the Binance hack that saw over $6 billion in digital assets stolen. \"The Daily Wolf with Scott Melker"
+    },
+    {
+      "title": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains",
+      "description": "GLOBAL-FOREX/ (UPDATE 1, GRAPHIC):FOREX-Dollar heads for best year since 2022 on Fed rate outlook, yuan gains",
+      "url": "https://www.livemint.com/market/dollar-heads-for-best-year-since-2022-on-fed-rate-outlook-yuan-gains-11798138609750.html",
+      "image": "https://www.livemint.com/lm-img/img/2024/12/06/1600x900/logo/market3_1733466045716_1733466057117.png",
       "source": "LiveMint",
-      "published_at": "2026-12-24T13:07:55+00:00",
+      "published_at": "2026-12-24T18:56:49+00:00",
       "category": "India",
-      "simple_explanation": "CDSL share price target: Market experts have shares a positive outlook on CDSL stock, saying 20 crore demat accounts milestone is the reflection of its leadership. Religare Broking has recommended Buy"
+      "simple_explanation": "GLOBAL-FOREX/ (UPDATE 1, GRAPHIC):FOREX-Dollar heads for best year since 2022 on Fed rate outlook, yuan gains"
     },
     {
-      "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
-      "description": "12 anonymous media and sports executives each make one bold industry prediction for the new year.",
-      "url": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
+      "title": "S&P 500 Posts Weekly Gain Amid Broad Climb Led by Energy",
+      "description": "The Standard & Poor's 500 index rose 1.8% this week as the energy sector led a broad climb heading i",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-posts-weekly-gain-184506478.html?.tsrc=rss",
+      "image": "",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-24T18:45:06+00:00",
+      "category": "USA",
+      "simple_explanation": "The Standard & Poor's 500 index rose 1.8% this week as the energy sector led a broad climb heading i"
+    },
+    {
+      "title": "Carlyle-backed Quest Global files for $1.2 billion IPO",
+      "description": "Carlyle-backed Quest Global has filed draft papers with India's market regulator to raise up to Rs 10,766 crore through an initial public offering. The issue comprises a fresh share sale and an offer for sale by existing investors. The engineering services provider plans to use fresh proceeds to rep",
+      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/carlyle-backed-quest-global-files-for-1-2-billion-india-ipo/articleshow/137025838.cms",
+      "image": "https://img.etimg.com/photo/msid-137025838,imgsize-202490.cms",
+      "source": "Economic Times",
+      "published_at": "2026-12-24T18:44:27+00:00",
+      "category": "India",
+      "simple_explanation": "Carlyle-backed Quest Global has filed draft papers with India's market regulator to raise up to Rs 10,766 crore through an initial public offering. The issue comprises a fresh share sale and an offer "
+    },
+    {
+      "title": "Coinbase, Circle and Block compared amid crypto equity rebound",
+      "description": "Investing.com -- Bitcoin (BTC/USD) is at $49,543 (+5.55% today, +10.52% over 1 week) as of Dec 24, 12:57 PM EST. It is still -41.23% over 3 months and -43.48% YTD. Its 52-week range is $41,379–$97,787. This is a bounce inside a larger drawdown, not a confirmed reversal.",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-circle-block-compared-amid-183942649.html?.tsrc=rss",
+      "image": "",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-24T18:39:42+00:00",
+      "category": "Crypto",
+      "simple_explanation": "Investing.com -- Bitcoin (BTC/USD) is at $49,543 (+5.55% today, +10.52% over 1 week) as of Dec 24, 12:57 PM EST. It is still -41.23% over 3 months and -43.48% YTD. Its 52-week range is $41,379–$97,787"
+    },
+    {
+      "title": "S&P 500, chip stocks slip as Trump says he will sign chip export bill",
+      "description": "Investing.com -- The S&P 500 pulled back from its highs on Thursday closing up 0.65%, after President Donald Trump told NBC News he would sign new semiconductor export control legislation into law. Chip stocks fell on the news.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-chip-stocks-slip-183513972.html?.tsrc=rss",
+      "image": "",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-24T18:35:13+00:00",
+      "category": "USA",
+      "simple_explanation": "Investing.com -- The S&P 500 pulled back from its highs on Thursday closing up 0.65%, after President Donald Trump told NBC News he would sign new semiconductor export control legislation into law. Ch"
+    },
+    {
+      "title": "With a year-end rally in sight, what's in store for markets this January?",
+      "description": "US stocks (^DJI, ^IXIC, ^GSPC) rallied to close out Thursday's trading higher, giving investors hope of a Santa Claus Rally to come. Yahoo Finance Executive Editor Brian Sozzi examines a range of market conditions that could shape market trajectories in January 2027.",
+      "url": "https://finance.yahoo.com/video/with-a-year-end-rally-in-sight-whats-in-store-for-markets-this-january-181947763.html?.tsrc=rss",
+      "image": "",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-24T18:19:47+00:00",
+      "category": "USA",
+      "simple_explanation": "US stocks (^DJI, ^IXIC, ^GSPC) rallied to close out Thursday's trading higher, giving investors hope of a Santa Claus Rally to come. Yahoo Finance Executive Editor Brian Sozzi examines a range of mark"
+    },
+    {
+      "title": "Update: US Equity Indexes End Higher as China Trade Truce Extension Fuels Christmas Rally",
+      "description": "(Updates with the latest financial information and oil prices, world markets update, and corporate s",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-end-higher-181839156.html?.tsrc=rss",
+      "image": "",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-24T18:18:39+00:00",
+      "category": "Commodities",
+      "simple_explanation": "(Updates with the latest financial information and oil prices, world markets update, and corporate s"
+    },
+    {
+      "title": "Santa Claus Is Finally Giving Wall Street Something to Cheer About",
+      "description": "Santa’s seasonal stock-market rally is finally off to a good start, but high rates and AI jitters are still hanging over Wall Street.",
+      "url": "https://app.moby.co/home/news/news-santa-claus-is-finally-giving-wall-street-something-to-cheer-about?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+      "image": "",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-24T18:11:50+00:00",
+      "category": "USA",
+      "simple_explanation": "Santa’s seasonal stock-market rally is finally off to a good start, but high rates and AI jitters are still hanging over Wall Street."
+    },
+    {
+      "title": "US stocks end higher on Christmas Eve on trade optimism, megacap gains",
+      "description": "US stocks ended higher on Christmas Eve, with the Dow Jones, S&P 500 and Nasdaq posting gains in a shortened trading session. An extension of the US-China trade truce lifted investor sentiment, while gains in megacap stocks supported Wall Street. Investors also monitored AI chip volatility and infla",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-end-higher-on-christmas-eve-on-trade-optimism-megacap-gains/articleshow/137025192.cms",
+      "image": "https://img.etimg.com/photo/msid-137025192,imgsize-114784.cms",
+      "source": "Economic Times",
+      "published_at": "2026-12-24T18:10:53+00:00",
+      "category": "India",
+      "simple_explanation": "US stocks ended higher on Christmas Eve, with the Dow Jones, S&P 500 and Nasdaq posting gains in a shortened trading session. An extension of the US-China trade truce lifted investor sentiment, while "
+    },
+    {
+      "title": "US Equity Indexes End Higher After US Trade Truce With China",
+      "description": "US equity indexes ended higher Thursday after President Trump said the US plans to \"avoid further es",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-end-higher-180224947.html?.tsrc=rss",
+      "image": "",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-24T18:02:24+00:00",
+      "category": "Commodities",
+      "simple_explanation": "US equity indexes ended higher Thursday after President Trump said the US plans to \"avoid further es"
+    },
+    {
+      "title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
+      "description": "AI advances are pushing banks to upgrade their security systems years earlier than expected, according to Etherealize co-founder Danny Ryan.",
+      "url": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9CKDZFKFTPRRF7T3QNW3X8M/hi-will-quantum-safe-crypto-slow-ethereum-down-the-performance-tradeoff-explained.jpg",
+      "source": "CoinTelegraph",
+      "published_at": "2026-12-24T18:00:00+00:00",
+      "category": "Crypto",
+      "simple_explanation": "AI advances are pushing banks to upgrade their security systems years earlier than expected, according to Etherealize co-founder Danny Ryan."
+    },
+    {
+      "title": "IPO listings in 2026: India account for 25% of global market debut - What is fuelling the country’s public issue boom?",
+      "description": "India is set to account for nearly 25% of global IPO listings in 2026, with fundraising hitting record levels. Unlike global markets driven by AI-led mega-listings, India's IPO boom is being fuelled by companies across sectors, according to Redseer.",
+      "url": "https://www.livemint.com/market/ipo-listings-in-2026-india-account-for-25-of-global-market-debut-what-is-fuelling-the-country-s-public-issue-boom-11798132431672.html",
+      "image": "https://www.livemint.com/lm-img/img/2026/12/24/1600x900/logo/India_IPO_Growth_Outlook_1798134171594_TfUc_1798134176099_86vE_382b8027-1549-4b55-8a91-51211107d57e_sqc8.png",
+      "source": "LiveMint",
+      "published_at": "2026-12-24T17:52:05+00:00",
+      "category": "India",
+      "simple_explanation": "India is set to account for nearly 25% of global IPO listings in 2026, with fundraising hitting record levels. Unlike global markets driven by AI-led mega-listings, India's IPO boom is being fuelled b"
+    },
+    {
+      "title": "Stock Market Midday, Dec. 24: Markets Rally on U.S.-China Trade Truce Extension",
+      "description": "On Dec. 24, 2026, stocks extend gains as the broader market pushes higher before the holiday break.",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-midday-dec-24-markets-rally-on-u-s-china-trade-truce-extension/?.tsrc=rss",
+      "image": "",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-24T17:40:05+00:00",
+      "category": "Commodities",
+      "simple_explanation": "On Dec. 24, 2026, stocks extend gains as the broader market pushes higher before the holiday break."
+    },
+    {
+      "title": "Sector Update: Energy Stocks Rise Thursday Afternoon",
+      "description": "Energy stocks rose Thursday afternoon with the NYSE Energy Sector Index gaining 0.8% and the State S",
+      "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-thursday-173518526.html?.tsrc=rss",
+      "image": "",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-24T17:35:18+00:00",
+      "category": "Commodities",
+      "simple_explanation": "Energy stocks rose Thursday afternoon with the NYSE Energy Sector Index gaining 0.8% and the State S"
+    },
+    {
+      "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
+      "description": "A smart contract exploit involving Butter Network has drained an estimated $3.2 million from crypto wallets.",
+      "url": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3RTGB6W8ZNJPV69XHVA5WD7/hi-crypto-mixers-and-crosschain-bridges-how-hackers-hide-stolen-assets.jpg",
+      "source": "CoinTelegraph",
+      "published_at": "2026-12-24T17:31:54+00:00",
+      "category": "Crypto",
+      "simple_explanation": "A smart contract exploit involving Butter Network has drained an estimated $3.2 million from crypto wallets."
+    },
+    {
+      "title": "Trump's Iran Decision Reveals Trouble for Energy Stocks",
+      "description": "A deeper market imbalance could complicate oil's 2027 outlook.",
+      "url": "https://finance.yahoo.com/energy/articles/trumps-iran-decision-reveals-trouble-170832477.html?.tsrc=rss",
+      "image": "",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-24T17:08:32+00:00",
+      "category": "Commodities",
+      "simple_explanation": "A deeper market imbalance could complicate oil's 2027 outlook."
+    },
+    {
+      "title": "Limited Edition Collectibles: When 'Limited' Actually Means Worthless",
+      "description": "Here's a look at the markdown patterns the retailer has followed in previous years, including what shoppers should buy now and what may be worth waiting on.",
+      "url": "https://moneylion.com/trending/money/limited-edition-collectibles-or-worthless-trash?.tsrc=rss",
+      "image": "",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-24T17:00:39+00:00",
+      "category": "Commodities",
+      "simple_explanation": "Here's a look at the markdown patterns the retailer has followed in previous years, including what shoppers should buy now and what may be worth waiting on."
+    },
+    {
+      "title": "BIS denies certifying AI gold-testing device GoldSense for purity checks; maker issues clarification",
+      "description": "Mumbai-based India Gold Metaverse (IGM) said it never claimed BIS had approved the device for gold testing.",
+      "url": "https://www.livemint.com/market/commodities/bis-denies-certifying-ai-gold-testing-device-goldsense-for-purity-checks-maker-issues-clarification-11798129503345.html",
+      "image": "https://www.livemint.com/lm-img/img/2026/12/24/1600x900/logo/pexels-photo-8442334_1798130185550_4Cqp_1798130274030_VPss_635d4460-ecff-4a97-b0fe-f3bf652ec6b2_6DfF.jpeg",
+      "source": "LiveMint",
+      "published_at": "2026-12-24T16:41:52+00:00",
+      "category": "India",
+      "simple_explanation": "Mumbai-based India Gold Metaverse (IGM) said it never claimed BIS had approved the device for gold testing."
+    },
+    {
+      "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+      "description": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
+      "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
       "image": "",
       "source": "CNBC",
-      "published_at": "2026-12-24T13:03:24+00:00",
+      "published_at": "2026-12-24T16:34:28+00:00",
       "category": "USA",
-      "simple_explanation": "12 anonymous media and sports executives each make one bold industry prediction for the new year."
+      "simple_explanation": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks."
+    },
+    {
+      "title": "Investor Sentiment Lifted Meta Platforms (META) Shares Following Rapid Adoption of Muse AI Agent",
+      "description": "Parnassus Investments, an investment management firm, released its third-quarter 2026 investor letter for the “Parnassus Growth Equity Fund.” The letter can be downloaded here. The Fund (Investor Shares) returned 4.44% (net of fees), outperforming the Russell 1000 Growth Index’s 0.92% gain. Growth s",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/investor-sentiment-lifted-meta-platforms-162905888.html?.tsrc=rss",
+      "image": "",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-24T16:29:05+00:00",
+      "category": "Commodities",
+      "simple_explanation": "Parnassus Investments, an investment management firm, released its third-quarter 2026 investor letter for the “Parnassus Growth Equity Fund.” The letter can be downloaded here. The Fund (Investor Shar"
+    },
+    {
+      "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
+      "description": "Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk.",
+      "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAMDNQYCWT459JS6SWVFKV2A/hi-can-bitcoins-hard-cap-of-21-million-be-changed-1.jpg",
+      "source": "CoinTelegraph",
+      "published_at": "2026-12-24T16:26:00+00:00",
+      "category": "Crypto",
+      "simple_explanation": "Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk."
+    },
+    {
+      "title": "Investor Concern Over Rising Fuel Prices Drags on StandardAero (SARO)",
+      "description": "Parnassus Investments, an investment management firm, released its third-quarter 2026 investor letter for the “Parnassus Growth Equity Fund.” The letter can be downloaded here. The Fund (Investor Shares) returned 4.44% (net of fees), outperforming the Russell 1000 Growth Index’s 0.92% gain. Growth s",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/investor-concern-over-rising-fuel-162518004.html?.tsrc=rss",
+      "image": "",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-24T16:25:18+00:00",
+      "category": "Commodities",
+      "simple_explanation": "Parnassus Investments, an investment management firm, released its third-quarter 2026 investor letter for the “Parnassus Growth Equity Fund.” The letter can be downloaded here. The Fund (Investor Shar"
     },
     {
       "title": "Business is booming in the year-round Christmas town",
@@ -48,359 +328,79 @@
       "url": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
       "image": "",
       "source": "CNBC",
-      "published_at": "2026-12-24T13:00:02+00:00",
+      "published_at": "2026-12-24T16:08:01+00:00",
       "category": "USA",
       "simple_explanation": "Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination."
     },
     {
-      "title": "Moderna's 700% moonshot and Nvidia's $1.2 trillion free fall are making 2026 the stock market's wildest ride in years",
-      "description": "Moderna, memory, and cybersecurity stocks soared in 2026, while software, fintech, and crypto names sank.",
-      "url": "https://finance.yahoo.com/markets/article/modernas-700-moonshot-and-nvidias-12-trillion-free-fall-are-making-2026-the-stock-markets-wildest-ride-in-years-130000242.html?.tsrc=rss",
+      "title": "Dow jumps 400 points, Wall Street posts winning week as investors bet on Santa rally",
+      "description": "Megacap stocks and an extension of Trump's trade truce with China boosted sentiment.",
+      "url": "https://nypost.com/2026/12/24/business/dow-jumps-400-points-wall-street-on-track-for-winning-week-as-investors-bet-on-santa-rally/?.tsrc=rss",
       "image": "",
       "source": "Yahoo Finance",
-      "published_at": "2026-12-24T13:00:00+00:00",
+      "published_at": "2026-12-24T16:04:24+00:00",
       "category": "USA",
-      "simple_explanation": "Moderna, memory, and cybersecurity stocks soared in 2026, while software, fintech, and crypto names sank."
+      "simple_explanation": "Megacap stocks and an extension of Trump's trade truce with China boosted sentiment."
     },
     {
-      "title": "GQG's Big India U-Turn: From Rs 37,000 Crore Bet to Heavy Selling",
-      "description": "",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/gqgs-big-india-u-turn-from-rs-37000-crore-bet-to-heavy-selling/videoshow/137016560.cms",
-      "image": "",
-      "source": "Economic Times",
-      "published_at": "2026-12-24T12:54:00+00:00",
-      "category": "India",
-      "simple_explanation": ""
-    },
-    {
-      "title": "HALLIGAN: Which way global oil prices in 2027?",
-      "description": "After a tumultuous 2026 – a year when the outbreak of war between the US and Iran choked off the Strait of Hormuz, briefly catapulting Brent crude to an eye-watering $126 a barrel – countless stockbrokers and investment bankers are now singing from a decidedly dovish hymn sheet. While the oil price ",
-      "url": "http://www.intellinews.com/halligan-which-way-global-oil-prices-in-2027/?.tsrc=rss",
+      "title": "Gold's 35% Slide and Bitcoin's Brutal Drawdown: The Myth of the Perfect Hedge",
+      "description": "A rough year for two popular inflation hedges hides a decade of impressive purchasing-power gains.",
+      "url": "https://www.fool.com/investing/2026/12/24/gold-s-35-slide-and-bitcoin-s-brutal-drawdown-the-myth-of-the-perfect-hedge/?.tsrc=rss",
       "image": "",
       "source": "Yahoo Finance",
-      "published_at": "2026-12-24T12:51:31+00:00",
+      "published_at": "2026-12-24T15:52:02+00:00",
       "category": "Commodities",
-      "simple_explanation": "After a tumultuous 2026 – a year when the outbreak of war between the US and Iran choked off the Strait of Hormuz, briefly catapulting Brent crude to an eye-watering $126 a barrel – countless stockbro"
+      "simple_explanation": "A rough year for two popular inflation hedges hides a decade of impressive purchasing-power gains."
     },
     {
-      "title": "Stock Futures Rise Ahead of Holiday-Shortened Trading Session",
-      "description": "US equity futures were tracking in the green on Thursday, with markets set to close early for Christ",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-futures-rise-ahead-holiday-125024794.html?.tsrc=rss",
+      "title": "The Dow Has Regained Nearly 2,800 Points After a Sell-Off That Echoed 2018. Here's What Happened the Year After",
+      "description": "Eight years ago today, stocks hit bottom after a brutal December. What followed is encouraging, but there's one big difference this time.",
+      "url": "https://www.fool.com/investing/2026/12/24/the-dow-has-regained-nearly-2-800-points-after-a-sell-off-that-echoed-2018-here-s-what-happened-the-year-after/?.tsrc=rss",
       "image": "",
       "source": "Yahoo Finance",
-      "published_at": "2026-12-24T12:50:24+00:00",
+      "published_at": "2026-12-24T15:46:14+00:00",
       "category": "USA",
-      "simple_explanation": "US equity futures were tracking in the green on Thursday, with markets set to close early for Christ"
+      "simple_explanation": "Eight years ago today, stocks hit bottom after a brutal December. What followed is encouraging, but there's one big difference this time."
     },
     {
-      "title": "Dividend kings: Coal India, NMDC, NALCO or Hindustan Zinc - which metal and mining stock paid the most in 2026?",
-      "description": "Among the four companies, Coal India was 2026’s dividend king with  ₹26.50 per share. NALCO followed with  ₹12, Hindustan Zinc with  ₹11, and NMDC with  ₹3.50.",
-      "url": "https://www.livemint.com/market/stock-market-news/dividend-kings-coal-india-vs-nmdc-vs-nalco-vs-hindustan-zinc-which-metal-and-mining-stock-paid-highest-dividend-in-202-11798114678267.html",
-      "image": "https://www.livemint.com/lm-img/img/2026/12/24/1600x900/logo/GGhhh_1798116400025_T9Hk_1798116409571_Hz0l_c6072cfd-e4ef-4a1d-814a-3047f9d52e25_iS1P.png",
+      "title": "US Markets: Xerox shares jump 172% in 6 sessions! What's behind this explosive rally in Nasdaq stock? Explained",
+      "description": "Xerox shares surged 172% in six trading sessions. The rally followed reports that global executives were asking staff to print critical information in preparation for potential cyberattacks, while heavy short interest may have amplified gains.",
+      "url": "https://www.livemint.com/market/stock-market-news/us-markets-xerox-shares-pop-172-in-6-sessions-whats-behind-this-explosive-rally-in-nasdaq-listed-stock-explained-11798125384343.html",
+      "image": "https://www.livemint.com/lm-img/img/2026/12/24/1600x900/logo/Xerox_two_1798126579497_OcwI_1798126600532_FRZf_a7db1cf6-60d4-4aa4-b770-679806184d04_UgPk.png",
       "source": "LiveMint",
-      "published_at": "2026-12-24T12:48:35+00:00",
+      "published_at": "2026-12-24T15:38:39+00:00",
       "category": "India",
-      "simple_explanation": "Among the four companies, Coal India was 2026’s dividend king with  ₹26.50 per share. NALCO followed with  ₹12, Hindustan Zinc with  ₹11, and NMDC with  ₹3.50."
+      "simple_explanation": "Xerox shares surged 172% in six trading sessions. The rally followed reports that global executives were asking staff to print critical information in preparation for potential cyberattacks, while hea"
     },
     {
-      "title": "Premarket movers: Rare earth stocks fall on U.S.-China trade truce",
-      "description": "Investing.com - U.S. stock index futures edged higher on Thursday, building on Wall Street’s gains in the previous session as an extension of the U.S.-China trade truce helped chipmakers recover, while investors looked past firm inflation data ahead of a holiday-shortened trading session.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-rare-earth-stocks-124723326.html?.tsrc=rss",
+      "title": "Beyond Fed Rate Hikes: Why Gold ETFs Are Still Worth Buying",
+      "description": "Gold is under pressure from a hawkish Fed. But long-term investors look beyond near-term weakness and consider gold ETFs.",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/beyond-fed-rate-hikes-why-151000460.html?.tsrc=rss",
       "image": "",
       "source": "Yahoo Finance",
-      "published_at": "2026-12-24T12:47:23+00:00",
-      "category": "USA",
-      "simple_explanation": "Investing.com - U.S. stock index futures edged higher on Thursday, building on Wall Street’s gains in the previous session as an extension of the U.S.-China trade truce helped chipmakers recover, whil"
+      "published_at": "2026-12-24T15:10:00+00:00",
+      "category": "Commodities",
+      "simple_explanation": "Gold is under pressure from a hawkish Fed. But long-term investors look beyond near-term weakness and consider gold ETFs."
     },
     {
-      "title": "Oil prices, corporate flows push rupee to sharpest weekly fall in sixteen",
-      "description": "The rupee ended Friday at 92.93 per dollar, slipping 0.1% on the day and 0.7% over the week. Traders cited firm oil prices, a stronger dollar and corporate demand, including royalty and dividend payments. Holiday-thinned trading amplified modest flows. US inflation and anticipated Federal Reserve hi",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/oil-prices-corporate-flows-push-rupee-to-sharpest-weekly-fall-in-sixteen/articleshow/137016101.cms",
-      "image": "https://img.etimg.com/photo/msid-137016101,imgsize-37298.cms",
+      "title": "Sebi proposes extending automated trading restrictions to all UPSI events",
+      "description": "The Securities and Exchange Board of India (Sebi) has proposed expanding automatic trading restrictions on designated persons of listed companies and their immediate relatives to cover all unpublished price-sensitive information, including mergers, acquisitions, dividend announcements and fundraisin",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-proposes-wider-automatic-trading-curbs-to-prevent-insider-trading/articleshow/137020097.cms",
+      "image": "https://img.etimg.com/photo/msid-137020097,imgsize-.cms",
       "source": "Economic Times",
-      "published_at": "2026-12-24T12:43:01+00:00",
+      "published_at": "2026-12-24T15:08:14+00:00",
       "category": "India",
-      "simple_explanation": "The rupee ended Friday at 92.93 per dollar, slipping 0.1% on the day and 0.7% over the week. Traders cited firm oil prices, a stronger dollar and corporate demand, including royalty and dividend payme"
+      "simple_explanation": "The Securities and Exchange Board of India (Sebi) has proposed expanding automatic trading restrictions on designated persons of listed companies and their immediate relatives to cover all unpublished"
     },
     {
-      "title": "MicroStrategy technical levels: key support and resistance amid Bitcoin pressure",
-      "description": "Investing.com -- Strategy Inc (MSTR) breaking below $58.50 support would reopen the downside toward $55.48, then the weekly support band near $52.99–$51.65.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/microstrategy-technical-levels-key-support-122952103.html?.tsrc=rss",
+      "title": "Can a Gold Mining Stock Pay a Retiree’s Bills?",
+      "description": "A $100,000 bet on Treasuries throws off thousands in yearly interest, while gold miners promise something very different. Newmont, Franco-Nevada and Agnico Eagle each carry a hidden catch that every income-hungry retiree should weigh first.",
+      "url": "https://247wallst.com/personal-finance/2026/12/24/can-a-gold-mining-stock-pay-a-retirees-bills/?.tsrc=rss",
       "image": "",
       "source": "Yahoo Finance",
-      "published_at": "2026-12-24T12:29:52+00:00",
-      "category": "Crypto",
-      "simple_explanation": "Investing.com -- Strategy Inc (MSTR) breaking below $58.50 support would reopen the downside toward $55.48, then the weekly support band near $52.99–$51.65."
-    },
-    {
-      "title": "India bonds post first weekly loss in three on oil spike",
-      "description": "Indian government bonds declined this week, ending a two-week rally amid oil prices and fiscal concerns. The benchmark 2036 yield rose five basis points to 7.2706% during holiday-shortened trading. Investors weighed crude above $90, record cash shortages and plans for spending. November inflation hi",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-post-first-weekly-loss-in-three-on-oil-spike/articleshow/137015550.cms",
-      "image": "https://img.etimg.com/photo/msid-137015550,imgsize-55564.cms",
-      "source": "Economic Times",
-      "published_at": "2026-12-24T12:25:00+00:00",
-      "category": "India",
-      "simple_explanation": "Indian government bonds declined this week, ending a two-week rally amid oil prices and fiscal concerns. The benchmark 2036 yield rose five basis points to 7.2706% during holiday-shortened trading. In"
-    },
-    {
-      "title": "Russia’s largest bank Sberbank rolls out crypto trading",
-      "description": "Sberbank has launched Bitcoin and Ether trading in its banking app, after receiving more than 40,000 crypto wallet applications since early December.",
-      "url": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4AKW3XPT7HT038RPJCR9B5F/digital-bank-russia.jpg",
-      "source": "CoinTelegraph",
-      "published_at": "2026-12-24T12:24:16+00:00",
-      "category": "Crypto",
-      "simple_explanation": "Sberbank has launched Bitcoin and Ether trading in its banking app, after receiving more than 40,000 crypto wallet applications since early December."
-    },
-    {
-      "title": "The S&P 500’s Best Stock Rarely Repeats. Here’s What History Says About Moderna in 2027.",
-      "description": "Moderna just posted the best run in the S&P 500, powered by a cancer vaccine that finally delivered. But the last time this stock soared, the boom unraveled fast, and one former champion still sits far below its peak.",
-      "url": "https://247wallst.com/investing/2026/12/24/the-sp-500s-best-stock-rarely-repeats-heres-what-history-says-about-moderna-in-2027/?.tsrc=rss",
-      "image": "",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-24T12:22:50+00:00",
-      "category": "USA",
-      "simple_explanation": "Moderna just posted the best run in the S&P 500, powered by a cancer vaccine that finally delivered. But the last time this stock soared, the boom unraveled fast, and one former champion still sits fa"
-    },
-    {
-      "title": "India's sovereign green bond market tops $10 bln, steady 'greenium' underscores investor demand",
-      "description": "India’s green bond market has topped $10 billion in under four years since its first issuance. The government recently raised 30 billion rupees through 30-year bonds, taking total issuance to 997 billion rupees. Insurer demand has supported auctions because the securities match long-term liabilities",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/indias-sovereign-green-bond-market-tops-10-bln-steady-greenium-underscores-investor-demand/articleshow/137015440.cms",
-      "image": "https://img.etimg.com/photo/msid-137015440,imgsize-126254.cms",
-      "source": "Economic Times",
-      "published_at": "2026-12-24T12:22:10+00:00",
-      "category": "India",
-      "simple_explanation": "India’s green bond market has topped $10 billion in under four years since its first issuance. The government recently raised 30 billion rupees through 30-year bonds, taking total issuance to 997 bill"
-    },
-    {
-      "title": "Nike Is the Dow's Biggest Loser of 2026. Is It a Buy Before 2027?",
-      "description": "The stock has lost more than half of its value this year.",
-      "url": "https://www.fool.com/investing/2026/12/24/nike-is-the-dows-biggest-loser-of-2026-is-it-a-buy-before-2027/?.tsrc=rss",
-      "image": "",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-24T12:20:02+00:00",
-      "category": "USA",
-      "simple_explanation": "The stock has lost more than half of its value this year."
-    },
-    {
-      "title": "Beating all odds! Nifty Pharma rallies over 38% in 2026, emerges as top sectoral performer: Will the gains hold in 2027?",
-      "description": "India’s pharmaceutical sector has surged in 2026, supported by stronger domestic demand, steady US generics pricing and defensive investor interest. Kotak Institutional Equities sees continued domestic growth and a major CDMO opportunity.",
-      "url": "https://www.livemint.com/market/stock-market-news/beating-all-odds-nifty-pharma-rallies-over-38-in-2026-emerges-as-top-sectoral-performer-will-the-gains-hold-in-2027-11798111395886.html",
-      "image": "https://www.livemint.com/lm-img/img/2026/12/24/1600x900/logo/Nifty_Pharma_Rally_1798113618849_9BMf_1798113634799_eB1L_302c21c7-29a8-47b1-87c3-3727e304599c_ShQa.png",
-      "source": "LiveMint",
-      "published_at": "2026-12-24T12:20:00+00:00",
-      "category": "India",
-      "simple_explanation": "India’s pharmaceutical sector has surged in 2026, supported by stronger domestic demand, steady US generics pricing and defensive investor interest. Kotak Institutional Equities sees continued domesti"
-    },
-    {
-      "title": "Stock market today: Dow, S&P 500, Nasdaq futures rise as investors eye Santa Claus rally",
-      "description": "US stock futures traded higher ahead of the Christmas holiday as investors watched for the first indication of a Santa Claus rally to end 2026.",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html?.tsrc=rss",
-      "image": "",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-24T12:18:04+00:00",
-      "category": "USA",
-      "simple_explanation": "US stock futures traded higher ahead of the Christmas holiday as investors watched for the first indication of a Santa Claus rally to end 2026."
-    },
-    {
-      "title": "Abu Dhabi’s IRHGT commits $1.3bn to Essar energy assets",
-      "description": "The investment marks the first initiative under a broader partnership spanning energy assets in the UK, India and international markets.",
-      "url": "https://www.offshore-technology.com/news/irhgt-investment-essar-energy-assets/?.tsrc=rss",
-      "image": "",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-24T12:12:42+00:00",
+      "published_at": "2026-12-24T15:00:52+00:00",
       "category": "Commodities",
-      "simple_explanation": "The investment marks the first initiative under a broader partnership spanning energy assets in the UK, India and international markets."
-    },
-    {
-      "title": "Strategy (MSTR) Says Bitcoin Quantum Protections Should Stay Voluntary As Holdings Grow",
-      "description": "On 23 Dec 2026, Strategy Inc. (NasdaqGS:MSTR) chair Michael Saylor dismissed mandatory quantum resistant upgrades for Bitcoin security as unnecessary. Saylor argued that any quantum focused protections for Bitcoin should remain voluntary and market driven rather than imposed on all users. Strategy h",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/strategy-mstr-says-bitcoin-quantum-121029503.html?.tsrc=rss",
-      "image": "",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-24T12:10:29+00:00",
-      "category": "Crypto",
-      "simple_explanation": "On 23 Dec 2026, Strategy Inc. (NasdaqGS:MSTR) chair Michael Saylor dismissed mandatory quantum resistant upgrades for Bitcoin security as unnecessary. Saylor argued that any quantum focused protection"
-    },
-    {
-      "title": "3 Oil Stocks Retail Investors Are Watching As Brent Prices Swing",
-      "description": "Oil and gas exploration stocks are back in the spotlight as the Iran war keeps energy markets on edge and recent Brent moves shake investor expectations. Soaring profit forecasts for Western producers create a rare window where cash flows and risk may be pulling in opposite directions. This article ",
-      "url": "https://finance.yahoo.com/energy/articles/3-oil-stocks-retail-investors-121026329.html?.tsrc=rss",
-      "image": "",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-24T12:10:26+00:00",
-      "category": "Commodities",
-      "simple_explanation": "Oil and gas exploration stocks are back in the spotlight as the Iran war keeps energy markets on edge and recent Brent moves shake investor expectations. Soaring profit forecasts for Western producers"
-    },
-    {
-      "title": "From Wall Street to India: How AI cyberattack fears sparked a rally in paper stocks",
-      "description": "Fears of AI-powered cyberattacks are reviving investor interest in traditional paper records and microfilm. Xerox shares have more than doubled in four sessions, while Kodak has gained around 43% in two weeks. The optimism has spilled over to Indian paper stocks, including JK Paper, Emami Paper and ",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/from-wall-street-to-india-how-ai-cyberattack-fears-sparked-a-rally-in-paper-stocks/slideshow/137015396.cms",
-      "image": "https://img.etimg.com/photo/msid-137015020,imgsize-15225.cms",
-      "source": "Economic Times",
-      "published_at": "2026-12-24T12:08:54+00:00",
-      "category": "India",
-      "simple_explanation": "Fears of AI-powered cyberattacks are reviving investor interest in traditional paper records and microfilm. Xerox shares have more than doubled in four sessions, while Kodak has gained around 43% in t"
-    },
-    {
-      "title": "Circle Is Betting $300 Million on Moving Wall Street Onchain",
-      "description": "The company behind USDC wants to own the financial infrastructure that runs on its digital dollars.",
-      "url": "https://thewolfden.substack.com/p/circle-is-betting-300-million-on?.tsrc=rss",
-      "image": "",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-24T12:01:54+00:00",
-      "category": "Crypto",
-      "simple_explanation": "The company behind USDC wants to own the financial infrastructure that runs on its digital dollars."
-    },
-    {
-      "title": "5 Factors Warming Wall Street's Christmas: ETFs in Focus",
-      "description": "Hot inflation hasn't killed the holiday cheer. See what could power Wall Street's year-end rally and which ETFs are in winning momentum.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/5-factors-warming-wall-streets-120000520.html?.tsrc=rss",
-      "image": "",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-24T12:00:00+00:00",
-      "category": "USA",
-      "simple_explanation": "Hot inflation hasn't killed the holiday cheer. See what could power Wall Street's year-end rally and which ETFs are in winning momentum."
-    },
-    {
-      "title": "Why the crash is the worst time to give up on crypto: Fmr CFTC Chair",
-      "description": "Watching your crypto bleed out and wondering if it's over? Former CFTC Chairman J. Christopher Giancarlo, known to crypto fans as \"Crypto Dad,\" tells Yahoo Finance Executive Editor Brian Sozzi that today's crash looks exactly like the 1870s railroad bust: fraud, speculation, and fortunes wiped out, ",
-      "url": "https://finance.yahoo.com/video/why-crash-worst-time-crypto-120000744.html?.tsrc=rss",
-      "image": "",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-24T12:00:00+00:00",
-      "category": "Crypto",
-      "simple_explanation": "Watching your crypto bleed out and wondering if it's over? Former CFTC Chairman J. Christopher Giancarlo, known to crypto fans as \"Crypto Dad,\" tells Yahoo Finance Executive Editor Brian Sozzi that to"
-    },
-    {
-      "title": "Stock split: Up to 1000% return in 3 yrs! 2 multibagger stocks to split before 2026 ends - Do you own? Check record date",
-      "description": "SC Agrotech and Hypersoft Technologies have announced stock splits, with record dates of December 29 and 30, 2026, respectively. SC Agrotech’s split is 10:1, while Hypersoft’s is 1:5. Investors must hold the shares by the applicable record date to qualify.",
-      "url": "https://www.livemint.com/market/stock-market-news/stock-split-up-to-1000-return-in-3-yrs-2-multibagger-stocks-to-split-before-2026-ends-do-you-own-check-record-date-11798109318045.html",
-      "image": "https://www.livemint.com/lm-img/img/2026/12/24/1600x900/logo/stock_split_1798112723759_BdCM_1798112723885_pBBT_19d5adf3-e899-472c-9f83-d4ba27cec326_81CI.png",
-      "source": "LiveMint",
-      "published_at": "2026-12-24T11:47:17+00:00",
-      "category": "India",
-      "simple_explanation": "SC Agrotech and Hypersoft Technologies have announced stock splits, with record dates of December 29 and 30, 2026, respectively. SC Agrotech’s split is 10:1, while Hypersoft’s is 1:5. Investors must h"
-    },
-    {
-      "title": "Global Crude, China Trade Outlooks Lift European Bourses Midday",
-      "description": "European bourses tracked higher midday Thursday in holiday-thinned trading, as investors weighed low",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/global-crude-china-trade-outlooks-113945575.html?.tsrc=rss",
-      "image": "",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-24T11:39:45+00:00",
-      "category": "Commodities",
-      "simple_explanation": "European bourses tracked higher midday Thursday in holiday-thinned trading, as investors weighed low"
-    },
-    {
-      "title": "ChatGPT Predicts Bitcoin’s Price Every Christmas Until 2030 — Its Bull Case May Surprise You",
-      "description": "ChatGPT put Bitcoin at $75,000 on Christmas Day 2027 in its central scenario, still below its Christmas 2025 price. The model’s base case first crosses…",
-      "url": "https://www.ccn.com/news/crypto/chatgpt-bitcoins-price-christmas-2030-bull-case/?.tsrc=rss",
-      "image": "",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-24T11:32:16+00:00",
-      "category": "Crypto",
-      "simple_explanation": "ChatGPT put Bitcoin at $75,000 on Christmas Day 2027 in its central scenario, still below its Christmas 2025 price. The model’s base case first crosses…"
-    },
-    {
-      "title": "IT Q3 preview: Where Motilal Oswal sees growth, margin pressure and value in tech stocks",
-      "description": "Motilal Oswal expects Indian IT companies to report a stable but mixed Q3FY27, with muted discretionary demand and a stronger rupee weighing on margins. HCLTech, LTIMindtree and Tech Mahindra may lead large-cap growth, while Persistent and Coforge are expected to outperform among mid-tier players. T",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/it-q3-preview-where-motilal-oswal-sees-growth-margin-pressure-and-value-in-tech-stocks/slideshow/137013751.cms",
-      "image": "https://img.etimg.com/photo/msid-137013566,imgsize-33044.cms",
-      "source": "Economic Times",
-      "published_at": "2026-12-24T11:22:19+00:00",
-      "category": "India",
-      "simple_explanation": "Motilal Oswal expects Indian IT companies to report a stable but mixed Q3FY27, with muted discretionary demand and a stronger rupee weighing on margins. HCLTech, LTIMindtree and Tech Mahindra may lead"
-    },
-    {
-      "title": "Gold financier stocks under pressure: Muthoot Finance, Manappuram, IIFL fall up to 35% in 2026; buy or sell?",
-      "description": "Gold financier stocks, including Muthoot Finance, Manappuram Finance and IIFL Finance, have fallen up to 35% in 2026 amid weakness in gold prices. Should investors use the recent correction to buy these stocks, or is it better to wait?",
-      "url": "https://www.livemint.com/market/stock-market-news/gold-financier-stocks-under-pressure-muthoot-finance-manappuram-iifl-fall-up-to-35-in-2026-buy-or-sell-11798108776144.html",
-      "image": "https://www.livemint.com/lm-img/img/2026/12/24/1600x900/logo/gold_financier_stocks_1798111179415_PkXV_1798111182366_gAhg_1220eb52-50e0-4d0c-b0f2-136e46140c5b_pSRd.png",
-      "source": "LiveMint",
-      "published_at": "2026-12-24T11:21:01+00:00",
-      "category": "India",
-      "simple_explanation": "Gold financier stocks, including Muthoot Finance, Manappuram Finance and IIFL Finance, have fallen up to 35% in 2026 amid weakness in gold prices. Should investors use the recent correction to buy the"
-    },
-    {
-      "title": "Recession Odds in 2027 Are Increasing. Here's What History Says Investors Should Do.",
-      "description": "Wall Street's mood is souring heading into the new year. History tells a far happier story.",
-      "url": "https://www.fool.com/investing/2026/12/24/recession-odds-in-2027-are-increasing-heres-what-history-says-investors-should-do/?.tsrc=rss",
-      "image": "",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-24T11:20:02+00:00",
-      "category": "USA",
-      "simple_explanation": "Wall Street's mood is souring heading into the new year. History tells a far happier story."
-    },
-    {
-      "title": "Bitcoin Climbs Above $48,000 as Oil Drops, Quantum Concerns Ease",
-      "description": "Bitcoin advanced as a retreat in oil prices and a rebound in technology shares lifted risk appetite, extending a modest recovery from a selloff sparked by fears over the cryptocurrency's long-term security.",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-climbs-above-48-000-111344547.html?.tsrc=rss",
-      "image": "",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-24T11:13:44+00:00",
-      "category": "Commodities",
-      "simple_explanation": "Bitcoin advanced as a retreat in oil prices and a rebound in technology shares lifted risk appetite, extending a modest recovery from a selloff sparked by fears over the cryptocurrency's long-term sec"
-    },
-    {
-      "title": "Gold Price Today on December 24, 2026",
-      "description": "As of December 24, 2026, the price of gold is $3,647.41 per ounce. See updated daily gold price, historical gold price charts, percentage changes and gold trends at USA TODAY Money.",
-      "url": "https://www.usatoday.com/story/money/investing/2026/12/24/gold-price-on-december-24-2026/93370194007/?.tsrc=rss",
-      "image": "",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-24T11:09:15+00:00",
-      "category": "Commodities",
-      "simple_explanation": "As of December 24, 2026, the price of gold is $3,647.41 per ounce. See updated daily gold price, historical gold price charts, percentage changes and gold trends at USA TODAY Money."
-    },
-    {
-      "title": "800% rally in 7 years! Why is Motilal Oswal betting on this multibagger stock with 20% upside? Key growth triggers",
-      "description": "Motilal Oswal initiated coverage of Poly Medicure with a Buy rating and a  ₹2,360 target, citing international sales recovery, product launches and acquisitions. It expects revenue to grow 21% annually through FY29, with cardiology, orthopaedics and dialysis offering additional opportunities.",
-      "url": "https://www.livemint.com/market/stock-market-news/800-rally-in-7-years-why-is-motilal-oswal-betting-on-this-multibagger-stock-with-20-upside-key-growth-triggers-11798108842688.html",
-      "image": "https://www.livemint.com/lm-img/img/2026/12/24/1600x900/logo/Healthcare_Stock_Growth_Outlook_1798109260466_RA8c_1798109266591_CNGI_3194bdad-fab8-43bb-af24-9e467049b27b_6bag.png",
-      "source": "LiveMint",
-      "published_at": "2026-12-24T11:09:02+00:00",
-      "category": "India",
-      "simple_explanation": "Motilal Oswal initiated coverage of Poly Medicure with a Buy rating and a  ₹2,360 target, citing international sales recovery, product launches and acquisitions. It expects revenue to grow 21% annuall"
-    },
-    {
-      "title": "US Treasury finalizes rules for state oversight of stablecoins",
-      "description": "Eligible state-licensed stablecoin issuers can continue operating for up to 12 months while federal regulators review state regulatory frameworks.",
-      "url": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAKQXQGRZ857JDM6TK6AQRMJ/hi-us-stablecoin-bills-compared-genius-act.jpg",
-      "source": "CoinTelegraph",
-      "published_at": "2026-12-24T10:56:22+00:00",
-      "category": "Crypto",
-      "simple_explanation": "Eligible state-licensed stablecoin issuers can continue operating for up to 12 months while federal regulators review state regulatory frameworks."
-    },
-    {
-      "title": "Tube Investments of India among 4 stocks hitting 52-week lows; slipped up to 10% in a month",
-      "description": "Four BSE 200 stocks, including Tube Investments of India, NTPC Green Energy, Supreme Industries and Tata Power, touched fresh 52-week lows on Thursday amid a sharp decline in the benchmark Sensex. Tube Investments was the worst performer among the four, falling nearly 10% over the past month.",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/tube-investments-of-india-among-4-stocks-hitting-52-week-lows-slipped-up-to-10-in-a-month/slideshow/137012742.cms",
-      "image": "https://img.etimg.com/photo/msid-137012661,imgsize-3466.cms",
-      "source": "ET Markets",
-      "published_at": "2026-12-24T10:51:46+00:00",
-      "category": "India",
-      "simple_explanation": "Four BSE 200 stocks, including Tube Investments of India, NTPC Green Energy, Supreme Industries and Tata Power, touched fresh 52-week lows on Thursday amid a sharp decline in the benchmark Sensex. Tub"
-    },
-    {
-      "title": "Banks predict jump in gold price as government deficits rise",
-      "description": "Major banks are forecasting a jump in the price of gold as unstable government finances undermine faith in global currencies and trigger a flight to safety.",
-      "url": "https://uk.finance.yahoo.com/news/banks-predict-jump-gold-price-100000669.html?.tsrc=rss",
-      "image": "",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-24T10:00:00+00:00",
-      "category": "Commodities",
-      "simple_explanation": "Major banks are forecasting a jump in the price of gold as unstable government finances undermine faith in global currencies and trigger a flight to safety."
-    },
-    {
-      "title": "Altcoins Have a New Rival Heading Into 2027, and It Comes From Wall Street",
-      "description": "Altcoins excluding ETH make up 23% of December spot trading, down from 35% in September, as TradFi perps gain ground.",
-      "url": "https://beincrypto.com/altcoins-wall-street-stock-trading/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-      "image": "",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-24T10:00:00+00:00",
-      "category": "Commodities",
-      "simple_explanation": "Altcoins excluding ETH make up 23% of December spot trading, down from 35% in September, as TradFi perps gain ground."
+      "simple_explanation": "A $100,000 bet on Treasuries throws off thousands in yearly interest, while gold miners promise something very different. Newmont, Franco-Nevada and Agnico Eagle each carry a hidden catch that every i"
     }
   ]
 }
