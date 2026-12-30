@@ -1,16 +1,396 @@
 {
-  "last_updated": "2026-12-30T00:08:40.938686+00:00",
+  "last_updated": "2026-12-30T07:39:51.210760+00:00",
   "total": 40,
   "articles": [
     {
-      "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
-      "description": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
-      "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+      "title": "Kaynes Technology share price crashes 10% to 52-week low; stock down 40% in 2026 | What's weighing on the stock?",
+      "description": "Kaynes Technology shares fell nearly 10% on Wednesday, hitting a 52-week low of  ₹2,352.65 amid concerns over business growth, slowing smart-metering activity and weakness in electronics manufacturing stocks. Despite first-half revenue and order-book growth, rising working-capital days.",
+      "url": "https://www.livemint.com/market/stock-market-news/kaynes-technology-share-price-crashes-10-to-52-week-low-stock-down-40-in-2026-whats-weighing-on-the-stock-11798614755967.html",
+      "image": "https://www.livemint.com/lm-img/img/2026/12/30/1600x900/logo/Kaynes_Technology_Stock_Crash_Alert_1798615690797_DoaS_1798615696971_8Wqg_1e72c6c8-cdcd-4a1c-91d9-1f6fee542208_AZOr.png",
+      "source": "LiveMint",
+      "published_at": "2026-12-30T07:32:00+00:00",
+      "category": "India",
+      "simple_explanation": "Kaynes Technology shares fell nearly 10% on Wednesday, hitting a 52-week low of  ₹2,352.65 amid concerns over business growth, slowing smart-metering activity and weakness in electronics manufacturing"
+    },
+    {
+      "title": "IIFL Finance gets interim tax relief, but re-rating triggers remain scarce",
+      "description": "A court reprieve and Blackstone's continued commitment offer relief, but unresolved tax demands, weaker gold prices and earnings cuts cloud IIFL Finance's recovery.",
+      "url": "https://www.livemint.com/market/mark-to-market/iifl-finance-share-price-tax-dispute-blackstone-investment-11798610835342.html",
+      "image": "https://www.livemint.com/lm-img/img/2026/12/30/1600x900/logo/IIFL_Finance_1798614831429_BHzu_1798614831565_3IOr_670371ae-18f1-49bf-ba2e-81fb0255c844_I1Y7.png",
+      "source": "LiveMint",
+      "published_at": "2026-12-30T07:16:36+00:00",
+      "category": "India",
+      "simple_explanation": "A court reprieve and Blackstone's continued commitment offer relief, but unresolved tax demands, weaker gold prices and earnings cuts cloud IIFL Finance's recovery."
+    },
+    {
+      "title": "Bitcoin slips as Treasury yields top 5%, ETF outflows return",
+      "description": "Investing.com -- Bitcoin edged lower during Wednesday’s Asian session as U.S. Treasury yields climbed above 5%, making non-yielding assets less attractive, while investors assessed the potential economic fallout from Washington’s military strike on Cuba and expectations of further Federal Reserve ra",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-slips-treasury-yields-top-071339742.html?.tsrc=rss",
+      "image": "",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-30T07:13:39+00:00",
+      "category": "Crypto",
+      "simple_explanation": "Investing.com -- Bitcoin edged lower during Wednesday’s Asian session as U.S. Treasury yields climbed above 5%, making non-yielding assets less attractive, while investors assessed the potential econo"
+    },
+    {
+      "title": "DMart…the nation's largest supermarket chain is facing stiff competition from the emerging e-commerce players…",
+      "description": "DMart’s business remains financially strong, but weaker profit growth, declining returns and rising borrowing are challenging its premium valuation. Management expects same-store growth to remain subdued and acknowledges quick-commerce competition.",
+      "url": "https://www.livemint.com/market/stock-market-news/dmartthe-nations-largest-supermarket-chain-is-facing-stiff-competition-from-the-emerging-e-commerce-players-11798609406875.html",
+      "image": "https://www.livemint.com/lm-img/img/2026/12/30/1600x900/logo/Dmart_1798614297597_FfKJ_1798614297725_g2UQ_b60d981b-7da5-442b-93e5-77e032bb8a1a_msl6.png",
+      "source": "LiveMint",
+      "published_at": "2026-12-30T07:12:19+00:00",
+      "category": "India",
+      "simple_explanation": "DMart’s business remains financially strong, but weaker profit growth, declining returns and rising borrowing are challenging its premium valuation. Management expects same-store growth to remain subd"
+    },
+    {
+      "title": "Last stock split of 2026! This small-cap multibagger stock hits 5% lower circuit on record date | Check ratio, returns",
+      "description": "Small-cap multibagger stock opened at  ₹21.99 apiece on BSE today, as compared to previous close of  ₹21.34 on Tuesday and touched an intraday low of  ₹20.28 on December 30.",
+      "url": "https://www.livemint.com/market/stock-market-news/stock-split-alert-small-cap-multibagger-stock-hypersoft-technologies-hits-5-lower-circuit-today-check-record-date-11798610453282.html",
+      "image": "https://www.livemint.com/lm-img/img/2026/12/30/1600x900/logo/Hyper_1798613159421_WKsS_1798613159621_WfbH_33838080-e43f-41ef-a4ad-560b725aa3b9_PGTe.png",
+      "source": "LiveMint",
+      "published_at": "2026-12-30T06:46:54+00:00",
+      "category": "India",
+      "simple_explanation": "Small-cap multibagger stock opened at  ₹21.99 apiece on BSE today, as compared to previous close of  ₹21.34 on Tuesday and touched an intraday low of  ₹20.28 on December 30."
+    },
+    {
+      "title": "Micron shares fall 4.5% for seventh straight session: What's behind the decline?",
+      "description": "Micron shares fell 4.5%, extending losses to seven sessions amid concerns over Chinese competition, easing memory chip prices and potential pressure on profitability despite record quarterly revenue.",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/micron-shares-fall-4-5-for-seventh-straight-session-whats-behind-the-decline/slideshow/137161445.cms",
+      "image": "https://img.etimg.com/photo/msid-137161223,imgsize-223312.cms",
+      "source": "Economic Times",
+      "published_at": "2026-12-30T06:45:50+00:00",
+      "category": "India",
+      "simple_explanation": "Micron shares fell 4.5%, extending losses to seven sessions amid concerns over Chinese competition, easing memory chip prices and potential pressure on profitability despite record quarterly revenue."
+    },
+    {
+      "title": "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000",
+      "description": "Many commentators saw bitcoin hitting new highs in 2026, but that did not materialize due to security concerns and macro factors weighing on the market.",
+      "url": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
       "image": "",
       "source": "CNBC",
-      "published_at": "2026-12-29T23:59:49+00:00",
+      "published_at": "2026-12-30T06:44:35+00:00",
       "category": "USA",
-      "simple_explanation": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes."
+      "simple_explanation": "Many commentators saw bitcoin hitting new highs in 2026, but that did not materialize due to security concerns and macro factors weighing on the market."
+    },
+    {
+      "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
+      "description": "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027.",
+      "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+      "image": "",
+      "source": "CNBC",
+      "published_at": "2026-12-30T06:44:16+00:00",
+      "category": "USA",
+      "simple_explanation": "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027."
+    },
+    {
+      "title": "Investors seek new winners in India as blue-chip bets unravel",
+      "description": "The rotation in market leadership comes as the benchmark NSE Nifty 50 Index risks snapping a decade-long run of annual gains.",
+      "url": "https://www.livemint.com/market/stock-market-news/india-stock-market-winners-losers-in-2026-11798612225566.html",
+      "image": "https://www.livemint.com/lm-img/img/2026/12/30/1600x900/logo/National_Stock_Exchange_1798612913737_48ly_1798612913871_oBJ7_f33487e7-1a09-4e94-988a-e61b9a6b00a1_lpK4.JPG",
+      "source": "LiveMint",
+      "published_at": "2026-12-30T06:43:52+00:00",
+      "category": "India",
+      "simple_explanation": "The rotation in market leadership comes as the benchmark NSE Nifty 50 Index risks snapping a decade-long run of annual gains."
+    },
+    {
+      "title": "Sun TV Network share price surges 7%; stock still down 15% in a month | Can bulls regain control? What lies ahead?",
+      "description": "Sun TV Network shares rose more than 7% on Wednesday amid heavy trading and a broader small-cap recovery, but faced resistance at  ₹575–580. Analysts flagged  ₹540–535 as key support. The move came despite recent share-price weakness and a quarterly revenue decline.",
+      "url": "https://www.livemint.com/market/stock-market-news/sun-tv-network-share-price-surges-7-stock-still-down-15-in-a-month-can-bulls-regain-control-what-lies-ahead-11798610462505.html",
+      "image": "https://www.livemint.com/lm-img/img/2026/12/30/1600x900/logo/Sun_TV_Shares_Surge_7_1798612741503_wmw0_1798612747158_WSdo_a34c255f-91c6-4915-9cb5-fa138e915394_GHHZ.png",
+      "source": "LiveMint",
+      "published_at": "2026-12-30T06:41:12+00:00",
+      "category": "India",
+      "simple_explanation": "Sun TV Network shares rose more than 7% on Wednesday amid heavy trading and a broader small-cap recovery, but faced resistance at  ₹575–580. Analysts flagged  ₹540–535 as key support. The move came de"
+    },
+    {
+      "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+      "description": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.",
+      "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+      "image": "",
+      "source": "CNBC",
+      "published_at": "2026-12-30T06:23:11+00:00",
+      "category": "USA",
+      "simple_explanation": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference."
+    },
+    {
+      "title": "Critical Metals stock jumps: Why the Greenland rare-earth developer is back in focus",
+      "description": "Critical Metals shares surged nearly 20% amid renewed US-China rare-earth supply concerns. Its Greenland mining project attracted investor interest, though funding challenges, delayed revenue and execution risks remain significant.",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/critical-metals-stock-jumps-why-the-greenland-rare-earth-developer-is-back-in-focus/slideshow/137161116.cms",
+      "image": "https://img.etimg.com/photo/msid-137160687,imgsize-53776.cms",
+      "source": "Economic Times",
+      "published_at": "2026-12-30T06:19:03+00:00",
+      "category": "India",
+      "simple_explanation": "Critical Metals shares surged nearly 20% amid renewed US-China rare-earth supply concerns. Its Greenland mining project attracted investor interest, though funding challenges, delayed revenue and exec"
+    },
+    {
+      "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
+      "description": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said.",
+      "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
+      "image": "",
+      "source": "CNBC",
+      "published_at": "2026-12-30T06:07:04+00:00",
+      "category": "USA",
+      "simple_explanation": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said."
+    },
+    {
+      "title": "Oil Prices Slip as Massive U.S. Crude Build Overshadows Houthi Attacks",
+      "description": "Oil prices slipped as a massive U.S. crude inventory build outweighed escalating threats to Middle Eastern oil supplies.",
+      "url": "https://finance.yahoo.com/energy/articles/oil-prices-slip-massive-u-060000259.html?.tsrc=rss",
+      "image": "",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-30T06:00:00+00:00",
+      "category": "Commodities",
+      "simple_explanation": "Oil prices slipped as a massive U.S. crude inventory build outweighed escalating threats to Middle Eastern oil supplies."
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "description": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
+      "source": "CoinTelegraph",
+      "published_at": "2026-12-30T06:00:00+00:00",
+      "category": "Crypto",
+      "simple_explanation": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
+    {
+      "title": "Satoshi Nakamoto’s Bitcoin Fortune May Be $1B Bigger Than Estimated, Coinbase Exec Says",
+      "description": "Grogan said Satoshi mined less and less as others joined, going from nearly 80% of blocks in January 2009 to under 9% by April 2010.",
+      "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/satoshi-nakamoto-s-bitcoin-fortune-may-be-1b-bigger-than-estimated-coinbase-exec-says/cNdy8yPRafr?.tsrc=rss",
+      "image": "",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-30T05:20:38+00:00",
+      "category": "Crypto",
+      "simple_explanation": "Grogan said Satoshi mined less and less as others joined, going from nearly 80% of blocks in January 2009 to under 9% by April 2010."
+    },
+    {
+      "title": "Want to ride the 2027 market rally? Axis Direct names 9 stocks with up to 54% upside",
+      "description": "Axis Direct expects Indian markets to reach new highs in 2027, with benchmark gains remaining in single digits. Its nine stock picks span banking, consumer goods, aluminium, healthcare, life sciences, auto components and cement sectors. Pricol and Star Cement show the highest stated upside, at 54% a",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/want-to-ride-the-2027-market-rally-axis-direct-names-9-stocks-with-up-to-54-upside/slideshow/137159876.cms",
+      "image": "https://img.etimg.com/photo/msid-137159089,imgsize-48580.cms",
+      "source": "Economic Times",
+      "published_at": "2026-12-30T05:10:26+00:00",
+      "category": "India",
+      "simple_explanation": "Axis Direct expects Indian markets to reach new highs in 2027, with benchmark gains remaining in single digits. Its nine stock picks span banking, consumer goods, aluminium, healthcare, life sciences,"
+    },
+    {
+      "title": "Investors seek new winners on D-Street as blue-chip bets unravel",
+      "description": "Indian equities enter 2027 amid shifting investment trends, with pharmaceuticals, AI-linked hardware and stock exchanges emerging as top performers in 2026. Meanwhile, IT, infrastructure and Reliance Industries struggled. Investors will watch earnings recovery, foreign inflows, government spending a",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/investors-seek-new-winners-on-d-street-as-blue-chip-bets-unravel/articleshow/137158662.cms",
+      "image": "https://img.etimg.com/photo/msid-137158662,imgsize-180044.cms",
+      "source": "Economic Times",
+      "published_at": "2026-12-30T04:58:44+00:00",
+      "category": "India",
+      "simple_explanation": "Indian equities enter 2027 amid shifting investment trends, with pharmaceuticals, AI-linked hardware and stock exchanges emerging as top performers in 2026. Meanwhile, IT, infrastructure and Reliance "
+    },
+    {
+      "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
+      "description": "Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.",
+      "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+      "image": "",
+      "source": "CNBC",
+      "published_at": "2026-12-30T04:37:33+00:00",
+      "category": "USA",
+      "simple_explanation": "Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access."
+    },
+    {
+      "title": "‘Extremely Bullish’: Anthony Scaramucci Sees a New Asset Class Emerging in 2027, Says It Could Become the Next Gold and Silver",
+      "description": "Quick Read SkyBridge Capital founder Anthony Scaramucci predicts collectibles could become a major alternative asset class in 2027, comparable to gold and silver, as tokenization makes rare physical items easier to buy and sell. He argues that fractional ownership could...",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/extremely-bullish-anthony-scaramucci-sees-043007434.html?.tsrc=rss",
+      "image": "",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-30T04:30:07+00:00",
+      "category": "Commodities",
+      "simple_explanation": "Quick Read SkyBridge Capital founder Anthony Scaramucci predicts collectibles could become a major alternative asset class in 2027, comparable to gold and silver, as tokenization makes rare physical i"
+    },
+    {
+      "title": "Their Late Aunt Bought 36 Gold Bars in 2004, When an Ounce Cost Less Than $400. Two Sisters, 59 and 63, Found Them in Her Safe Deposit Box, and Each One’s Half Is Worth About $65,461",
+      "description": "Two sisters, 59 and 63, split 36 one-ounce gold bars from their late aunt's safe deposit box. She paid about $14,353 in 2004. As of the Dec. 24, 2026 close, each sister's 18 bars were worth about $65,461.",
+      "url": "https://247wallst.com/personal-finance/2026/12/29/their-late-aunt-bought-36-gold-bars-in-2004-when-an-ounce-cost-less-than-400-two-sisters-59-and-63-found-them-in-her-safe-deposit-box-and-each-ones-half-is-worth-about-65461/?.tsrc=rss",
+      "image": "",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-30T04:24:00+00:00",
+      "category": "Commodities",
+      "simple_explanation": "Two sisters, 59 and 63, split 36 one-ounce gold bars from their late aunt's safe deposit box. She paid about $14,353 in 2004. As of the Dec. 24, 2026 close, each sister's 18 bars were worth about $65,"
+    },
+    {
+      "title": "Coinbase confirms $87.5M loss from Christmas Day exploit",
+      "description": "Coinbase said it detected the fraudulent deposits within eight minutes and has since introduced an automated safeguard to halt Solana processing.",
+      "url": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2MT4V83BPCA5X7B3XFWNYE8/hi-crypto-derivatives-are-now-available-how-much-interest-is-there-for-us-coinbase.jpg",
+      "source": "CoinTelegraph",
+      "published_at": "2026-12-30T03:58:16+00:00",
+      "category": "Crypto",
+      "simple_explanation": "Coinbase said it detected the fraudulent deposits within eight minutes and has since introduced an automated safeguard to halt Solana processing."
+    },
+    {
+      "title": "HEG Advanced Materials among 5 stocks closing below VWAP. Do you own any?",
+      "description": "Five Nifty500 stocks closed more than 2% below their VWAP on December 29, according to StockEdge's technical scan, a sign of selling pressure into the close.",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/heg-advanced-materials-among-5-stocks-closing-below-vwap-do-you-own-any/slideshow/137157698.cms",
+      "image": "https://img.etimg.com/photo/msid-137157632,imgsize-369137.cms",
+      "source": "Economic Times",
+      "published_at": "2026-12-30T03:47:31+00:00",
+      "category": "India",
+      "simple_explanation": "Five Nifty500 stocks closed more than 2% below their VWAP on December 29, according to StockEdge's technical scan, a sign of selling pressure into the close."
+    },
+    {
+      "title": "​Stocks to buy in 2027: Motilal Oswal raises earnings estimates for BSE, NSE, 2 other capital market stocks. Check target prices",
+      "description": "​Motilal Oswal lifted earnings estimates for four capital-market stocks as trading activity rebounded after Sebi’s closing-auction changes. The brokerage noted an 86% rise in average daily options-premium turnover, broadening potential earnings drivers. It maintained buy ratings on NSE, BSE, Groww a",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-in-2027-motilal-oswal-raises-earnings-estimates-for-bse-nse-2-other-capital-market-stocks-check-target-prices/slideshow/137157584.cms",
+      "image": "https://img.etimg.com/photo/msid-137157480,imgsize-10356.cms",
+      "source": "Economic Times",
+      "published_at": "2026-12-30T03:38:48+00:00",
+      "category": "India",
+      "simple_explanation": "​Motilal Oswal lifted earnings estimates for four capital-market stocks as trading activity rebounded after Sebi’s closing-auction changes. The brokerage noted an 86% rise in average daily options-pre"
+    },
+    {
+      "title": "HUDCO among 6 stocks showing RSI Trending Up",
+      "description": "Six Nifty500 stocks gained over 3% and featured in the RSI Trending Up scan on December 30, according to StockEdge data. The scan identifies stocks whose Relative Strength Index (RSI) crosses above 50 from below, signalling strengthening price momentum.",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/hudco-among-6-stocks-showing-rsi-trending-up/slideshow/137157556.cms",
+      "image": "https://img.etimg.com/photo/msid-137157472,imgsize-408868.cms",
+      "source": "ET Markets",
+      "published_at": "2026-12-30T03:38:39+00:00",
+      "category": "India",
+      "simple_explanation": "Six Nifty500 stocks gained over 3% and featured in the RSI Trending Up scan on December 30, according to StockEdge data. The scan identifies stocks whose Relative Strength Index (RSI) crosses above 50"
+    },
+    {
+      "title": "Bitcoin’s Coinbase Discount Just Hit Its Longest Streak On Record— Are US Buyers Finally Coming Back?",
+      "description": "Glassnode said U.S. investors were buying into the most recent price dip, and it wanted to see BTC trade above $51,000 to become more bullish.",
+      "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-s-coinbase-discount-just-hit-its-longest-streak-ever-are-us-buyers-finally-coming-back/cNdyNRORafF?.tsrc=rss",
+      "image": "",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-30T03:32:03+00:00",
+      "category": "Crypto",
+      "simple_explanation": "Glassnode said U.S. investors were buying into the most recent price dip, and it wanted to see BTC trade above $51,000 to become more bullish."
+    },
+    {
+      "title": "Jim Cramer Sees Weeks of ‘Purgatory’ for Stocks After Death Cross Hits S&P 500 and Dow",
+      "description": "CNBC host Jim Cramer said investors face more than a month of limbo for some “terrific” stocks after the S&P 500 and Dow Jones Industrial Average flashed a death cross, as top tech CEOs are set to face congressional hearings next year. Warns of ‘Purgatory’ After Death Cross In a post on X Tuesday, C",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-sees-weeks-purgatory-033136820.html?.tsrc=rss",
+      "image": "",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-30T03:31:36+00:00",
+      "category": "USA",
+      "simple_explanation": "CNBC host Jim Cramer said investors face more than a month of limbo for some “terrific” stocks after the S&P 500 and Dow Jones Industrial Average flashed a death cross, as top tech CEOs are set to fac"
+    },
+    {
+      "title": "ET Markets Poll: How high can Nifty go in 2027? Here's what 16 experts expect",
+      "description": "Survey expectations for 2027 are broadly positive: Nine of 16 participants predict Nifty50 returns of 10–15%, while others see gains above 15% or between 5% and 10%. Ten expect large-cap stocks to outperform, though six disagree or are unsure. Domestic equities dominate preferences with 14 votes; go",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/et-markets-poll-how-high-can-nifty-go-in-2027-heres-what-16-experts-expect/slideshow/137157268.cms",
+      "image": "https://img.etimg.com/photo/msid-137157145,imgsize-2692523.cms",
+      "source": "ET Markets",
+      "published_at": "2026-12-30T03:17:05+00:00",
+      "category": "India",
+      "simple_explanation": "Survey expectations for 2027 are broadly positive: Nine of 16 participants predict Nifty50 returns of 10–15%, while others see gains above 15% or between 5% and 10%. Ten expect large-cap stocks to out"
+    },
+    {
+      "title": "Prediction: The Semiconductor ETF Will Close Out 2027 Near This Price After 4 Straight Years of Beating the S&P 500",
+      "description": "Another year of impressive earnings growth for chipmakers could translate to a surprisingly modest gain for the fund.",
+      "url": "https://www.fool.com/investing/2026/12/29/prediction-the-semiconductor-etf-will-close-out-2027-near-this-price-after-4-straight-years-of-beating-the-s-and-p-500/?.tsrc=rss",
+      "image": "",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-30T03:11:02+00:00",
+      "category": "USA",
+      "simple_explanation": "Another year of impressive earnings growth for chipmakers could translate to a surprisingly modest gain for the fund."
+    },
+    {
+      "title": "XOM Stock Heads For Best Year Since 2022 — Why This Analyst Cut Its Price Target",
+      "description": "ExxonMobil is also on track to post a ninth consecutive day of gains, its best winning streak since 2021.",
+      "url": "https://stocktwits.com/news-articles/markets/equity/xom-stock-heads-for-best-year-since-2022-why-this-analyst-cut-its-price-target/cNdylBdRaf1?.tsrc=rss",
+      "image": "",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-30T02:25:28+00:00",
+      "category": "Commodities",
+      "simple_explanation": "ExxonMobil is also on track to post a ninth consecutive day of gains, its best winning streak since 2021."
+    },
+    {
+      "title": "Valero Energy (VLO) Leans On Complex Refineries, Is It Still Undervalued?",
+      "description": "Recent commentary on Valero Energy (VLO) has zeroed in on its complex refineries, which can handle a broad mix of crude types as freight costs and transportation expenses reshape global crude pricing. Against that backdrop, Valero Energy’s share price has moved sharply, with a 14.67% 1 month share p",
+      "url": "https://finance.yahoo.com/energy/articles/valero-energy-vlo-leans-complex-021042762.html?.tsrc=rss",
+      "image": "",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-30T02:10:42+00:00",
+      "category": "Commodities",
+      "simple_explanation": "Recent commentary on Valero Energy (VLO) has zeroed in on its complex refineries, which can handle a broad mix of crude types as freight costs and transportation expenses reshape global crude pricing."
+    },
+    {
+      "title": "Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents",
+      "description": "Mustafa Suleyman predicts AI agents will be able to run entire companies in 2027, earn their own keep and purchase resources needed to keep themselves running.",
+      "url": "https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M368H3Z8D0XWGWSGQZKMAXQJ/ai-crypto.jpg",
+      "source": "CoinTelegraph",
+      "published_at": "2026-12-30T01:54:18+00:00",
+      "category": "Crypto",
+      "simple_explanation": "Mustafa Suleyman predicts AI agents will be able to run entire companies in 2027, earn their own keep and purchase resources needed to keep themselves running."
+    },
+    {
+      "title": "Gold edges higher after two-session slide; Fed minutes in focus",
+      "description": "Investing.com-- Gold prices edged higher on Wednesday after falling in the last two sessions, but remained under pressure from a stronger U.S. dollar and expectations of further Federal Reserve interest-rate increases, while investors awaited minutes from the central bank’s latest policy meeting.",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/gold-holds-losses-investors-await-015140402.html?.tsrc=rss",
+      "image": "",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-30T01:51:40+00:00",
+      "category": "Commodities",
+      "simple_explanation": "Investing.com-- Gold prices edged higher on Wednesday after falling in the last two sessions, but remained under pressure from a stronger U.S. dollar and expectations of further Federal Reserve intere"
+    },
+    {
+      "title": "Oil falls as U.S. stockpile build offsets Hormuz risks, renewed Iran tensions",
+      "description": "Investing.com -- Oil prices fell on Wednesday as a sharp increase in U.S. crude inventories and expectations of ample global supplies weighed on sentiment, offsetting concerns over continued attacks on shipping in the Middle East and the possibility of renewed U.S. military action against Iran.",
+      "url": "https://finance.yahoo.com/energy/articles/oil-falls-us-stockpile-build-012933343.html?.tsrc=rss",
+      "image": "",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-30T01:29:33+00:00",
+      "category": "Commodities",
+      "simple_explanation": "Investing.com -- Oil prices fell on Wednesday as a sharp increase in U.S. crude inventories and expectations of ample global supplies weighed on sentiment, offsetting concerns over continued attacks o"
+    },
+    {
+      "title": "Gold Faces Worst Year Since 2013 — Mohamed El-Erian Calls It ‘Attractive’ As History Hints At A 2027 Comeback",
+      "description": "Gold bullion has plunged about 18% this year, down from about $5,000 an ounce earlier in the year to around $3,500 levels at the time of writing.",
+      "url": "https://stocktwits.com/news-articles/markets/equity/gold-faces-worst-year-since-2013-mohamed-el-erian-calls-it-attractive-as-history-hints-at-a-2027-comeback/cNdySqwRafL?.tsrc=rss",
+      "image": "",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-30T01:28:40+00:00",
+      "category": "Commodities",
+      "simple_explanation": "Gold bullion has plunged about 18% this year, down from about $5,000 an ounce earlier in the year to around $3,500 levels at the time of writing."
+    },
+    {
+      "title": "Gold Could See a $5 Billion Buying Spree in January. Will It End the Crash?",
+      "description": "Gold price rose in January after 5 of its last 6 losing years. See why a Fed rate hike could test that pattern in 2027.",
+      "url": "https://beincrypto.com/gold-price-january-2027-outlook/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+      "image": "",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-30T01:28:06+00:00",
+      "category": "Commodities",
+      "simple_explanation": "Gold price rose in January after 5 of its last 6 losing years. See why a Fed rate hike could test that pattern in 2027."
+    },
+    {
+      "title": "Argo Blockchain Cuts First-Half Loss but Flags Reliance on Controlling Shareholder Support",
+      "description": "Bitcoin miner Argo Blockchain (NASDAQ: $ARBK) on Tuesday reported a narrower loss for the first half of 2026, but w...",
+      "url": "https://www.cryptoprowl.com/releases/argo-blockchain-cuts-first-half-loss-but-flags-reliance-on-controlling-shareholder-support-8566?.tsrc=rss",
+      "image": "",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-30T00:57:00+00:00",
+      "category": "Crypto",
+      "simple_explanation": "Bitcoin miner Argo Blockchain (NASDAQ: $ARBK) on Tuesday reported a narrower loss for the first half of 2026, but w..."
+    },
+    {
+      "title": "U.S. stock futures tick higher ahead of Fed minutes",
+      "description": "Investing.com-- U.S. stock futures ticked higher in Asian trading Wednesday after Wall Street slipped for a second consecutive session, as investors looked ahead to fresh signals on the Federal Reserve’s interest-rate outlook.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-muted-wall-003500305.html?.tsrc=rss",
+      "image": "",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-30T00:35:00+00:00",
+      "category": "USA",
+      "simple_explanation": "Investing.com-- U.S. stock futures ticked higher in Asian trading Wednesday after Wall Street slipped for a second consecutive session, as investors looked ahead to fresh signals on the Federal Reserv"
+    },
+    {
+      "title": "The Stock Market Is Sounding an Alarm for the First Time in Nearly 30 Years. Here's Where the S&P 500 Is Headed in 2027, According to History.",
+      "description": "Valuations are approaching levels reminiscent of the dot-com bubble.",
+      "url": "https://www.fool.com/investing/2026/12/29/the-stock-market-is-sounding-an-alarm-for-the-first-time-in-nearly-30-years-here-s-where-the-s-and-p-500-is-headed-in-2027-according-to-history/?.tsrc=rss",
+      "image": "",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-30T00:20:02+00:00",
+      "category": "USA",
+      "simple_explanation": "Valuations are approaching levels reminiscent of the dot-com bubble."
     },
     {
       "title": "Why Brink's Stock Topped the Market on Tuesday",
@@ -21,386 +401,6 @@
       "published_at": "2026-12-29T23:53:11+00:00",
       "category": "USA",
       "simple_explanation": "An analyst at a prominent white-shoe investment bank substantially raised his price target."
-    },
-    {
-      "title": "Stock Market Today, Dec. 29: Nasdaq Slides as Micron Leads Tech Sell-Off and Treasury Yields Rise",
-      "description": "Geopolitical tensions and renewed pressure on technology stocks rattled Wall Street as investors reassessed the outlook for equities heading into 2027.",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/29/stock-market-today-dec-29-nasdaq-slides-as-micron-leads-tech-sell-off-and-treasury-yields-rise/?.tsrc=rss",
-      "image": "",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-29T23:40:08+00:00",
-      "category": "USA",
-      "simple_explanation": "Geopolitical tensions and renewed pressure on technology stocks rattled Wall Street as investors reassessed the outlook for equities heading into 2027."
-    },
-    {
-      "title": "If You Invest $1,000 in VOO Today, Here's What History Says It Could Be Worth in 10 Years",
-      "description": "The Vanguard S&P 500 ETF is still a rock-solid long-term investment.",
-      "url": "https://www.fool.com/investing/2026/12/29/if-you-invest-usd1-000-in-voo-today-here-s-what-history-says-it-could-be-worth-in-10-years/?.tsrc=rss",
-      "image": "",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-29T23:25:02+00:00",
-      "category": "USA",
-      "simple_explanation": "The Vanguard S&P 500 ETF is still a rock-solid long-term investment."
-    },
-    {
-      "title": "Did Pipeline And Carbon Storage Plans Just Shift Suncor's (TSX:SU) Investment Narrative?",
-      "description": "Suncor Energy is part of a Canadian oilsands alliance preparing for key 2027 milestones, including the proposed Pacific Link crude pipeline from Edmonton to the west coast and the Pathways carbon storage project, following recent sector updates on regulatory filings and project timing. The coordinat",
-      "url": "https://finance.yahoo.com/energy/articles/did-pipeline-carbon-storage-plans-231246951.html?.tsrc=rss",
-      "image": "",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-29T23:12:46+00:00",
-      "category": "Commodities",
-      "simple_explanation": "Suncor Energy is part of a Canadian oilsands alliance preparing for key 2027 milestones, including the proposed Pacific Link crude pipeline from Edmonton to the west coast and the Pathways carbon stor"
-    },
-    {
-      "title": "Metaplanet Starts a Waitlist for Its Bitcoin-Back Credit Card",
-      "description": "Metaplanet promised the card to shareholders in March with 1.6% back in bitcoin. Its new releases set no reward rate.",
-      "url": "https://unchainedcrypto.com/metaplanet-starts-a-waitlist-for-its-bitcoin-back-credit-card/?.tsrc=rss",
-      "image": "",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-29T23:10:00+00:00",
-      "category": "Crypto",
-      "simple_explanation": "Metaplanet promised the card to shareholders in March with 1.6% back in bitcoin. Its new releases set no reward rate."
-    },
-    {
-      "title": "Five REIT ETFs worth tracking: yields, returns, and costs compared",
-      "description": "Investing.com -- A screen of REIT and real estate ETFs returned a clear pattern. Four of the five picks below are US-focused, and one adds global reach. Prices and returns are index snapshots and may lag live quotes. Figures are as of the Dec 29, 2026 screen.",
-      "url": "https://finance.yahoo.com/real-estate/articles/five-reit-etfs-worth-tracking-230905873.html?.tsrc=rss",
-      "image": "",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-29T23:09:05+00:00",
-      "category": "USA",
-      "simple_explanation": "Investing.com -- A screen of REIT and real estate ETFs returned a clear pattern. Four of the five picks below are US-focused, and one adds global reach. Prices and returns are index snapshots and may "
-    },
-    {
-      "title": "$2.6 billion AI stock with Nvidia ties rebounds from 11% plunge",
-      "description": "Wall Street expects a sharp earnings recovery for the $2.6 billion data center company in 2027.",
-      "url": "https://www.thestreet.com/investing/stocks/ionic-digital-ai-stock-with-nvidia-ties-pares-11-plunge?.tsrc=rss",
-      "image": "",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-29T23:07:00+00:00",
-      "category": "Crypto",
-      "simple_explanation": "Wall Street expects a sharp earnings recovery for the $2.6 billion data center company in 2027."
-    },
-    {
-      "title": "21Shares to shutter 9 US crypto ETFs in January",
-      "description": "The latest closures include Ethereum and Solana staking ETFs and a Dogecoin ETF, following a “routine review” of the asset manager’s US product lineup.",
-      "url": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB1ZSYTCRRXENE1JPJ1HF48W/japan-crypto-etf-stablecoin-sakura-spring-business-1.jpg",
-      "source": "CoinTelegraph",
-      "published_at": "2026-12-29T23:02:40+00:00",
-      "category": "Crypto",
-      "simple_explanation": "The latest closures include Ethereum and Solana staking ETFs and a Dogecoin ETF, following a “routine review” of the asset manager’s US product lineup."
-    },
-    {
-      "title": "If you invested $1,000 in XRP last year, here's what it's worth now",
-      "description": "XRP is down nearly 60% in 2026 as part of the broader crypto slump.",
-      "url": "https://www.thestreet.com/crypto/investing/if-you-invested-1000-in-xrp-last-year-heres-what-its-worth-now?.tsrc=rss",
-      "image": "",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-29T23:01:00+00:00",
-      "category": "Crypto",
-      "simple_explanation": "XRP is down nearly 60% in 2026 as part of the broader crypto slump."
-    },
-    {
-      "title": "Why India Just Joined Trump’s Secretive 100-Year Venezuela Oil Power Play",
-      "description": "Reliance, ONGC, and Repsol aim to boost production at a Venezuelan oil block from 7,000 to 210,000 bpd, aligning with U.S. efforts to counter China’s influence.",
-      "url": "https://finance.yahoo.com/energy/articles/why-india-just-joined-trump-230000641.html?.tsrc=rss",
-      "image": "",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-29T23:00:00+00:00",
-      "category": "Commodities",
-      "simple_explanation": "Reliance, ONGC, and Repsol aim to boost production at a Venezuelan oil block from 7,000 to 210,000 bpd, aligning with U.S. efforts to counter China’s influence."
-    },
-    {
-      "title": "S&P 500, Nasdaq Drop Most In A Week After Cyberattack Targets Google’s Gemini —  NVDA, GOOG, SBUX, SPCX, COIN In Focus",
-      "description": "The S&P 500 and Nasdaq 100 dropped for the second straight session amid thin year-end trading volumes.",
-      "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-most-in-a-week-after-cyberattack-targets-google-s-gemini-nvda-goog-sbux-spcx-coin-in-focus/cNdDIwbRafX?.tsrc=rss",
-      "image": "",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-29T22:53:25+00:00",
-      "category": "USA",
-      "simple_explanation": "The S&P 500 and Nasdaq 100 dropped for the second straight session amid thin year-end trading volumes."
-    },
-    {
-      "title": "Kazakhstan Says Some Bitcoin Mined Under a State Program Is Going Into Its Crypto Reserve",
-      "description": "Deputy Prime Minister Zhaslan Madiyev announced the transfers but gave no figure for how many coins have moved.",
-      "url": "https://unchainedcrypto.com/kazakhstan-says-some-bitcoin-mined-under-a-state-program-is-going-into-its-crypto-reserve/?.tsrc=rss",
-      "image": "",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-29T22:50:00+00:00",
-      "category": "Crypto",
-      "simple_explanation": "Deputy Prime Minister Zhaslan Madiyev announced the transfers but gave no figure for how many coins have moved."
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "description": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
-      "source": "CoinTelegraph",
-      "published_at": "2026-12-29T22:19:46+00:00",
-      "category": "Crypto",
-      "simple_explanation": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
-    },
-    {
-      "title": "NXP Semiconductors (NXPI) Registers a Bigger Fall Than the Market: Important Facts to Note",
-      "description": "NXP Semiconductors (NXPI) closed at $269.14 in the latest trading session, marking a -1.03% move from the prior day.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/nxp-semiconductors-nxpi-registers-bigger-221504504.html?.tsrc=rss",
-      "image": "",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-29T22:15:04+00:00",
-      "category": "USA",
-      "simple_explanation": "NXP Semiconductors (NXPI) closed at $269.14 in the latest trading session, marking a -1.03% move from the prior day."
-    },
-    {
-      "title": "Pan American Silver (PAAS) Declines More Than Market: Some Information for Investors",
-      "description": "The latest trading day saw Pan American Silver (PAAS) settling at $32.69, representing a -2.74% change from its previous close.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/pan-american-silver-paas-declines-221504433.html?.tsrc=rss",
-      "image": "",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-29T22:15:04+00:00",
-      "category": "USA",
-      "simple_explanation": "The latest trading day saw Pan American Silver (PAAS) settling at $32.69, representing a -2.74% change from its previous close."
-    },
-    {
-      "title": "Here's Why AngloGold Ashanti (AU) Fell More Than Broader Market",
-      "description": "AngloGold Ashanti (AU) reached $74.23 at the closing of the latest trading day, reflecting a -1.54% change compared to its last close.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/heres-why-anglogold-ashanti-au-221503827.html?.tsrc=rss",
-      "image": "",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-29T22:15:03+00:00",
-      "category": "USA",
-      "simple_explanation": "AngloGold Ashanti (AU) reached $74.23 at the closing of the latest trading day, reflecting a -1.54% change compared to its last close."
-    },
-    {
-      "title": "Nucor (NUE) Increases Despite Market Slip: Here's What You Need to Know",
-      "description": "In the latest trading session, Nucor (NUE) closed at $283.85, marking a +1.86% move from the previous day.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/nucor-nue-increases-despite-market-221503217.html?.tsrc=rss",
-      "image": "",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-29T22:15:03+00:00",
-      "category": "USA",
-      "simple_explanation": "In the latest trading session, Nucor (NUE) closed at $283.85, marking a +1.86% move from the previous day."
-    },
-    {
-      "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
-      "description": "Strategy spent $1.17 billion repurchasing preferred stock in four weeks, more than 10 times its investment in Bitcoin.",
-      "url": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M5W4P12K292NZBRSP8W9DG6M/michael-saylors-big-bet-institutional-investments-role-in-bitcoins-price3-1.jpg",
-      "source": "CoinTelegraph",
-      "published_at": "2026-12-29T22:12:43+00:00",
-      "category": "Crypto",
-      "simple_explanation": "Strategy spent $1.17 billion repurchasing preferred stock in four weeks, more than 10 times its investment in Bitcoin."
-    },
-    {
-      "title": "Polygon’s $1T stablecoin year follows shift toward payments",
-      "description": "Polygon processed a record 2.4 billion transactions in 2026 as it expanded its payments business in emerging markets and sought new sources of revenue.",
-      "url": "https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB1WQ172V19CVE7MP2GGEG5E/hi-polygon-blockchain-explaine-1.jpg",
-      "source": "CoinTelegraph",
-      "published_at": "2026-12-29T22:09:54+00:00",
-      "category": "Crypto",
-      "simple_explanation": "Polygon processed a record 2.4 billion transactions in 2026 as it expanded its payments business in emerging markets and sought new sources of revenue."
-    },
-    {
-      "title": "Cipher Digital (CIFR) Wins Final ERCOT Base Load Status For Colchis And Stingray",
-      "description": "Cipher Digital (NasdaqGS:CIFR) secured final Base Load classifications from ERCOT for its Colchis and Stingray power projects. The ERCOT decision formally incorporates Colchis and Stingray into long term Texas grid planning for high power computing facilities. Management now has clearer visibility o",
-      "url": "https://finance.yahoo.com/energy/articles/cipher-digital-cifr-wins-final-220538184.html?.tsrc=rss",
-      "image": "",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-29T22:05:38+00:00",
-      "category": "Crypto",
-      "simple_explanation": "Cipher Digital (NasdaqGS:CIFR) secured final Base Load classifications from ERCOT for its Colchis and Stingray power projects. The ERCOT decision formally incorporates Colchis and Stingray into long t"
-    },
-    {
-      "title": "Analysts Question Cuba's Threat to U.S. Oil and LNG Exports",
-      "description": "Analysts remain divided over whether Cuba poses a credible threat to U.S. Gulf Coast energy infrastructure and shipping.",
-      "url": "https://finance.yahoo.com/energy/articles/analysts-cubas-threat-u-oil-220000955.html?.tsrc=rss",
-      "image": "",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-29T22:00:00+00:00",
-      "category": "Commodities",
-      "simple_explanation": "Analysts remain divided over whether Cuba poses a credible threat to U.S. Gulf Coast energy infrastructure and shipping."
-    },
-    {
-      "title": "Solana lender Save to shut down after exploit, citing AI security risks",
-      "description": "Save is winding down after more than five years of operations, following a $10,000 exploit affecting three of its lending pools.",
-      "url": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB1R2X6QDTJWYBD6TDST56T4/hi-bancor-excludes-japan-users.png",
-      "source": "CoinTelegraph",
-      "published_at": "2026-12-29T21:59:45+00:00",
-      "category": "Crypto",
-      "simple_explanation": "Save is winding down after more than five years of operations, following a $10,000 exploit affecting three of its lending pools."
-    },
-    {
-      "title": "Tech Rally Lifts Emerging-Market Stocks as Chip Concerns Ease",
-      "description": "Emerging-market stocks bounced back from Monday’s losses, led by technology shares, as concerns over the US strike on Cuba and chip-export controls eased.",
-      "url": "https://www.livemint.com/market/tech-rally-lifts-emerging-market-stocks-as-chip-concerns-ease-11798581362507.html",
-      "image": "https://www.livemint.com/lm-img/img/2024/12/06/1600x900/logo/market_2_1733466021722_1733466033367.jpg",
-      "source": "LiveMint",
-      "published_at": "2026-12-29T21:56:02+00:00",
-      "category": "India",
-      "simple_explanation": "Emerging-market stocks bounced back from Monday’s losses, led by technology shares, as concerns over the US strike on Cuba and chip-export controls eased."
-    },
-    {
-      "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
-      "description": "Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February.",
-      "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
-      "image": "",
-      "source": "CNBC",
-      "published_at": "2026-12-29T21:53:43+00:00",
-      "category": "USA",
-      "simple_explanation": "Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February."
-    },
-    {
-      "title": "Wall Street's Gold Comeback Bet Hinges on One Big Risk",
-      "description": "Gold's recovery could hinge on an unexpected AI development.",
-      "url": "https://finance.yahoo.com/markets/commodities/articles/wall-streets-gold-comeback-bet-214251430.html?.tsrc=rss",
-      "image": "",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-29T21:42:51+00:00",
-      "category": "Commodities",
-      "simple_explanation": "Gold's recovery could hinge on an unexpected AI development."
-    },
-    {
-      "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
-      "description": "Analytics firm BitOK traced 340 test operations and at least 57 Coinbase accounts behind the Christmas Day exploit. The exchange has not said how much it lost.",
-      "url": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss?.tsrc=rss",
-      "image": "",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-29T21:36:03+00:00",
-      "category": "Crypto",
-      "simple_explanation": "Analytics firm BitOK traced 340 test operations and at least 57 Coinbase accounts behind the Christmas Day exploit. The exchange has not said how much it lost."
-    },
-    {
-      "title": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
-      "description": "Trump reportedly warned lawmakers over the holidays that a Chinese attack on Taiwan is \"inevitable\" now that an export controls bill has passed.",
-      "url": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
-      "image": "",
-      "source": "CNBC",
-      "published_at": "2026-12-29T21:31:47+00:00",
-      "category": "USA",
-      "simple_explanation": "Trump reportedly warned lawmakers over the holidays that a Chinese attack on Taiwan is \"inevitable\" now that an export controls bill has passed."
-    },
-    {
-      "title": "US Equity Indexes End Lower as Mega-Cap Chipmakers Decline Amid Thin Trading, Bond Yields Rise",
-      "description": "US equity indexes ended lower Tuesday as mega-cap chipmakers declined amid thin trading volumes whil",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-end-lower-212916008.html?.tsrc=rss",
-      "image": "",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-29T21:29:16+00:00",
-      "category": "Commodities",
-      "simple_explanation": "US equity indexes ended lower Tuesday as mega-cap chipmakers declined amid thin trading volumes whil"
-    },
-    {
-      "title": "TSX Closer: Index Rises as Energy Stocks Lead Gains Despite Falling Crude Oil Prices",
-      "description": "The S&P/TSX Composite Index moved higher on Tuesday, led by gains in energy sector shares even as cr",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/tsx-closer-index-rises-energy-212736071.html?.tsrc=rss",
-      "image": "",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-29T21:27:36+00:00",
-      "category": "Commodities",
-      "simple_explanation": "The S&P/TSX Composite Index moved higher on Tuesday, led by gains in energy sector shares even as cr"
-    },
-    {
-      "title": "BitMart liquidators, founder clash over unauthorized crypto transfers",
-      "description": "With customer withdrawals suspended since August, uncertainty over BitMart’s remaining assets is growing ahead of a January court hearing.",
-      "url": "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAZCBBSA9RQA9D0AX91W5WN9/transactions-stopped.jpg",
-      "source": "CoinTelegraph",
-      "published_at": "2026-12-29T21:25:13+00:00",
-      "category": "Crypto",
-      "simple_explanation": "With customer withdrawals suspended since August, uncertainty over BitMart’s remaining assets is growing ahead of a January court hearing."
-    },
-    {
-      "title": "Oil Dips Below $90 in Quiet Holiday Trading With Focus on Hormuz",
-      "description": "Oil dipped below $90 a barrel as attacks on ships continued in the Strait of Hormuz though energy flows through the waterway remained robust.",
-      "url": "https://www.livemint.com/market/oil-dips-below-90-in-quiet-holiday-trading-with-focus-on-hormuz-11798579331271.html",
-      "image": "https://www.livemint.com/lm-img/img/2024/12/06/1600x900/logo/market1_1733465997762_1733466008348.jpg",
-      "source": "LiveMint",
-      "published_at": "2026-12-29T21:22:10+00:00",
-      "category": "India",
-      "simple_explanation": "Oil dipped below $90 a barrel as attacks on ships continued in the Strait of Hormuz though energy flows through the waterway remained robust."
-    },
-    {
-      "title": "Google says attacker stole code of Gemini AI models in cyber breach",
-      "description": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
-      "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
-      "image": "",
-      "source": "CNBC",
-      "published_at": "2026-12-29T21:08:46+00:00",
-      "category": "USA",
-      "simple_explanation": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week."
-    },
-    {
-      "title": "Sector Update: Energy Stocks Gain Late Afternoon",
-      "description": "Energy stocks were higher late Tuesday afternoon, with the NYSE Energy Sector Index rising 1.1% and",
-      "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-gain-afternoon-210130758.html?.tsrc=rss",
-      "image": "",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-29T21:01:30+00:00",
-      "category": "Commodities",
-      "simple_explanation": "Energy stocks were higher late Tuesday afternoon, with the NYSE Energy Sector Index rising 1.1% and"
-    },
-    {
-      "title": "Canadian stock movers: oil shares climb as gold miners and cannabis names retreat",
-      "description": "Imperial Oil led gains among major energy companies, rising 2.59% to C$171.95, while Canadian Natural Resources climbed 1.36% to C$66.93 and Cenovus Energy added 0.82% to C$38.09. Methanex gained 1.77% to C$89.15, while Northland Power advanced 1.54% to C$25.06.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/canadian-stock-movers-oil-shares-202009112.html?.tsrc=rss",
-      "image": "",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-29T20:20:09+00:00",
-      "category": "Commodities",
-      "simple_explanation": "Imperial Oil led gains among major energy companies, rising 2.59% to C$171.95, while Canadian Natural Resources climbed 1.36% to C$66.93 and Cenovus Energy added 0.82% to C$38.09. Methanex gained 1.77"
-    },
-    {
-      "title": "BC-Gold-Silver",
-      "description": "NEW YORK (AP) — Futures trading on the NY Merc Tuesday:Open High Low Settle Chg.'s open int 369,535 down 1,479  SILVER  5,000 troy oz.",
-      "url": "https://finance.yahoo.com/markets/commodities/articles/bc-gold-silver-200014328.html?.tsrc=rss",
-      "image": "",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-29T20:00:14+00:00",
-      "category": "Commodities",
-      "simple_explanation": "NEW YORK (AP) — Futures trading on the NY Merc Tuesday:Open High Low Settle Chg.'s open int 369,535 down 1,479  SILVER  5,000 troy oz."
-    },
-    {
-      "title": "Dollar reaches 22-month high as Fed minutes loom",
-      "description": "GLOBAL-FOREX/ (UPDATE 6):FOREX-Dollar reaches 22-month high as Fed minutes loom",
-      "url": "https://www.livemint.com/market/dollar-reaches-22-month-high-as-fed-minutes-loom-11798572737309.html",
-      "image": "https://www.livemint.com/lm-img/img/2024/12/06/1600x900/logo/market_4_1733466069237_1733466076549.png",
-      "source": "LiveMint",
-      "published_at": "2026-12-29T19:32:16+00:00",
-      "category": "India",
-      "simple_explanation": "GLOBAL-FOREX/ (UPDATE 6):FOREX-Dollar reaches 22-month high as Fed minutes loom"
-    },
-    {
-      "title": "US 10-year yield highest in nearly a month, 7-year-note auction sees lukewarm demand",
-      "description": "USA-BONDS/ (UPDATE 1):TREASURIES-US 10-year yield highest in nearly a month, 7-year-note auction sees lukewarm demand",
-      "url": "https://www.livemint.com/market/us-10-year-yield-highest-in-nearly-a-month-7-year-note-auction-sees-lukewarm-demand-11798569218318.html",
-      "image": "https://www.livemint.com/lm-img/img/2024/12/06/1600x900/logo/market_4_1733466069237_1733466076549.png",
-      "source": "LiveMint",
-      "published_at": "2026-12-29T18:33:37+00:00",
-      "category": "India",
-      "simple_explanation": "USA-BONDS/ (UPDATE 1):TREASURIES-US 10-year yield highest in nearly a month, 7-year-note auction sees lukewarm demand"
-    },
-    {
-      "title": "Abcourt Mines Provides November Production Update For Sleeping Giant Mine in Quebec",
-      "description": "Abcourt Mines (ABI.V) produced 610 ounces of gold in November and poured 507 ounces at its Sleeping",
-      "url": "https://finance.yahoo.com/markets/commodities/articles/abcourt-mines-provides-november-production-175647315.html?.tsrc=rss",
-      "image": "",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-29T17:56:47+00:00",
-      "category": "Commodities",
-      "simple_explanation": "Abcourt Mines (ABI.V) produced 610 ounces of gold in November and poured 507 ounces at its Sleeping"
-    },
-    {
-      "title": "Investors Circle Highlights Goldco's Retirement Survey Findings: 28% of Savers Over 45 Hold More Cash",
-      "description": "Investors Circle Highlights Goldco's Retirement Survey Findings: 28% of Savers Over 45 Hold More Cash Investors Circle Highlights Goldco's Retirement Survey Findings: 28% of Savers Over 45 Hold More Cash Wilmington, Delaware, United States, Dec. 29, 2026 (GLOBE NEWSWIRE) -- As prices climb, older Am",
-      "url": "https://finance.yahoo.com/markets/currencies/articles/investors-circle-highlights-goldcos-retirement-171000087.html?.tsrc=rss",
-      "image": "",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-29T17:10:00+00:00",
-      "category": "Commodities",
-      "simple_explanation": "Investors Circle Highlights Goldco's Retirement Survey Findings: 28% of Savers Over 45 Hold More Cash Investors Circle Highlights Goldco's Retirement Survey Findings: 28% of Savers Over 45 Hold More C"
     }
   ]
 }
